@@ -1,0 +1,43 @@
+services:
+  api:
+    build:
+      context: .
+      target: api
+    ports: ["127.0.0.1:8000:8000"]
+    environment: &artifact_env
+      BONDLENS_TRUST_LOCAL_ARTIFACTS: "1"
+      BONDLENS_POINT_DIR: /artifacts/point
+      BONDLENS_UNCERTAINTY_DIR: /artifacts/uncertainty
+    volumes: &artifact_mounts
+      - type: bind
+        source: ./artifacts/releases/v1/point
+        target: /artifacts/point
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./artifacts/releases/v1/uncertainty
+        target: /artifacts/uncertainty
+        read_only: true
+        bind:
+          create_host_path: false
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+  dashboard:
+    build:
+      context: .
+      target: dashboard
+    ports: ["127.0.0.1:8501:8501"]
+    environment: *artifact_env
+    volumes: *artifact_mounts
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+  tests:
+    profiles: [test]
+    build:
+      context: .
+      target: test

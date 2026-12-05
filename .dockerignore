@@ -7,3 +7,6 @@
 data
 models
 reports
+artifacts
+releases
+.ruff_cache

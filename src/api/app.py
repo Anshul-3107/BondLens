@@ -1,9 +1,12 @@
 """FastAPI service exposing BondLens health, batch, and singleton valuation routes."""
+
 from contextlib import asynccontextmanager
 from math import isfinite
 import os
+import logging
 from pathlib import Path
-from fastapi import FastAPI, Request
+from fastapi import FastAPI, Request, HTTPException
+from src.api.limits import BodyLimit
 from fastapi.encoders import jsonable_encoder
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
@@ -37,8 +40,13 @@ def create_app(
     point_dir: Path | None = None,
     trusted: bool | None = None,
     bundle: ValuationBundle | None = None,
+    max_batch: int = 1000,
+    max_body_bytes: int = 2_097_152,
 ) -> FastAPI:
     """Construct the FastAPI app; bundle loading and validation occur at startup."""
+
+    if max_batch < 1 or max_body_bytes < 1:
+        raise ValueError("Resource limits must be positive")
 
     @asynccontextmanager
     async def lifespan(application: FastAPI):
@@ -46,7 +54,9 @@ def create_app(
             application.state.bundle = bundle
         else:
             resolved_uncertainty = Path(
-                uncertainty_dir if uncertainty_dir is not None else os.environ.get("BONDLENS_UNCERTAINTY_DIR", "models/phase4")
+                uncertainty_dir
+                if uncertainty_dir is not None
+                else os.environ.get("BONDLENS_UNCERTAINTY_DIR", "models/phase4")
             )
             resolved_point = Path(
                 point_dir if point_dir is not None else os.environ.get("BONDLENS_POINT_DIR", "models/phase3/dcf")
@@ -63,6 +73,7 @@ def create_app(
                 trusted=True,
             )
         try:
+            logging.getLogger(__name__).info("Verified valuation bundle ready")
             yield
         finally:
             application.state.bundle = None
@@ -73,16 +84,23 @@ def create_app(
         description="Point-in-time clean price and calibrated uncertainty service for illiquid USD corporate bonds.",
         lifespan=lifespan,
     )
+    application.add_middleware(BodyLimit, max_bytes=max_body_bytes)
 
     @application.exception_handler(RequestValidationError)
     async def validation_exception_handler(_: Request, exc: RequestValidationError) -> JSONResponse:
-        safe_errors = _json_safe(jsonable_encoder(exc.errors()))
-        return JSONResponse(status_code=422, content={"detail": safe_errors})
+        errors = [{key: value for key, value in error.items() if key not in ("input", "ctx")} for error in exc.errors()]
+        safe_errors = _json_safe(jsonable_encoder(errors))
+        return JSONResponse(status_code=422, content={"detail": safe_errors, "code": "INVALID_REQUEST"})
+
+    @application.exception_handler(Exception)
+    async def unexpected_error(_: Request, exc: Exception) -> JSONResponse:
+        logging.getLogger(__name__).error("Valuation request failed (%s)", type(exc).__name__)
+        return JSONResponse(status_code=500, content={"detail": "Valuation unavailable", "code": "INTERNAL_ERROR"})
 
     def _bundle(request: Request) -> ValuationBundle:
         bundle = getattr(request.app.state, "bundle", None)
         if bundle is None:
-            raise RuntimeError("Valuation bundle is not initialized")
+            raise HTTPException(status_code=503, detail="Valuation bundle is not initialized")
         return bundle
 
     @application.get("/health", response_model=BundleHealth)
@@ -94,6 +112,8 @@ def create_app(
     def predict_batch(payload: BatchValuationRequest, request: Request) -> BatchValuationResponse:
         """Value an ordered batch of bonds; singleton callers submit a one-item list."""
         bundle = _bundle(request)
+        if len(payload.items) > max_batch:
+            raise HTTPException(status_code=413, detail=f"Batch limit is {max_batch} items")
         results = bundle.predict_batch(payload.items)
         return BatchValuationResponse(
             count=len(results),

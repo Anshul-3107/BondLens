@@ -1,4 +1,5 @@
 """Executable submission and dependency contracts for the foundation."""
+
 import sys
 import tomllib
 from pathlib import Path

@@ -1,0 +1,92 @@
+{
+  "benchmark_type": "serving_performance_no_label_evaluation",
+  "seed": 2026,
+  "sample_rows": 480,
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpus": 16,
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "bundle_health": {
+    "status": "ok",
+    "model_version": "bondlens-phase3-v1",
+    "point_model": "dcf",
+    "uncertainty_schema_version": 1,
+    "active_method": "standard",
+    "calibration_n": 3577,
+    "coverage_levels": [
+      0.8,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "ood_enabled": true,
+    "ood_threshold": 0.5224562728439541,
+    "point_fingerprint": "1f99ce4713ed3377975f453ff891a7c534782effe8357a7f34d4d504520e6904",
+    "runtime_fingerprint": "3e64f113fed4617fa12361e187487241d0800f7dcf451ada60557487340b0f66"
+  },
+  "cold_bundle_load_seconds": 0.03586339999947086,
+  "cold_first_prediction_seconds": 0.018139300000257208,
+  "cold_startup_plus_first_seconds": 0.054002699999728065,
+  "cold_peak_traced_mib": 2.1640052795410156,
+  "warm_singleton_iterations": 50,
+  "warm_singleton_median_ms": 12.028900000132126,
+  "warm_singleton_p95_ms": 17.7556649998678,
+  "warm_api_single_median_ms": 16.698700000233657,
+  "warm_api_single_p95_ms": 20.617339999807875,
+  "batch_scaling": [
+    {
+      "batch_size": 1,
+      "elapsed_seconds": 0.022862299999360403,
+      "rows_per_second": 43.74013113413682,
+      "ms_per_row": 22.862299999360403,
+      "peak_traced_mib": 0.6371383666992188
+    },
+    {
+      "batch_size": 10,
+      "elapsed_seconds": 0.06590289999985544,
+      "rows_per_second": 151.73839087539298,
+      "ms_per_row": 6.5902899999855435,
+      "peak_traced_mib": 0.6971597671508789
+    },
+    {
+      "batch_size": 50,
+      "elapsed_seconds": 0.20164679999925283,
+      "rows_per_second": 247.9583112659624,
+      "ms_per_row": 4.032935999985057,
+      "peak_traced_mib": 1.1429853439331055
+    },
+    {
+      "batch_size": 100,
+      "elapsed_seconds": 0.24498029999995197,
+      "rows_per_second": 408.1960876038588,
+      "ms_per_row": 2.4498029999995197,
+      "peak_traced_mib": 1.7378225326538086
+    },
+    {
+      "batch_size": 480,
+      "elapsed_seconds": 1.3807762000005823,
+      "rows_per_second": 347.6305573631683,
+      "ms_per_row": 2.8766170833345464,
+      "peak_traced_mib": 6.160739898681641
+    },
+    {
+      "batch_size": 1000,
+      "elapsed_seconds": 2.665288600000167,
+      "rows_per_second": 375.1938908229065,
+      "ms_per_row": 2.665288600000167,
+      "peak_traced_mib": 11.827247619628906
+    }
+  ],
+  "end_to_end_sample_seconds": 1.270090099999834,
+  "end_to_end_peak_traced_mib": 12.227605819702148,
+  "sample_gate_limit_seconds": 180.0,
+  "under_180s_gate": true
+}

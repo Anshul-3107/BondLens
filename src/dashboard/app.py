@@ -1,4 +1,5 @@
 """Streamlit dashboard for BondLens interactive valuation, review queues, and audit diagnostics."""
+
 from datetime import date
 import json
 import os
@@ -18,6 +19,7 @@ from src.dashboard.helpers import (
     load_report_artifacts,
     predict_items,
     summarize_batch,
+    subgroup_coverage_table,
 )
 from src.inference.service import ValuationBundle, load_valuation_bundle
 
@@ -61,8 +63,10 @@ def main() -> None:
         bundle: ValuationBundle | None = None
         api_url: str | None = None
         if mode == "In-Process Bundle":
-            uncertainty_dir = st.text_input("Uncertainty bundle", value="models/phase4")
-            point_dir = st.text_input("Point model", value="models/phase3/dcf")
+            uncertainty_dir = st.text_input(
+                "Uncertainty bundle", value=os.environ.get("BONDLENS_UNCERTAINTY_DIR", "models/phase4")
+            )
+            point_dir = st.text_input("Point model", value=os.environ.get("BONDLENS_POINT_DIR", "models/phase3/dcf"))
             env_trust = os.environ.get("BONDLENS_TRUST_LOCAL_ARTIFACTS", "").strip().lower() in ("1", "true", "yes")
             trusted = st.checkbox("Trust local joblib artifacts", value=env_trust)
             if trusted:
@@ -110,14 +114,25 @@ def main() -> None:
             c5, c6, c7, c8 = st.columns(4)
             sector = c5.text_input("sector (blank = missing)", value=preset.get("sector") or "")
             credit_rating = c6.text_input("credit_rating", value=str(preset.get("credit_rating", "BBB")))
-            face_value = c7.number_input("face_value (USD)", min_value=1.0, value=float(preset["face_value"]), step=100.0)
-            coupon_rate = c8.number_input("coupon_rate (decimal)", min_value=0.0, max_value=1.0, value=float(preset["coupon_rate"]), step=0.005, format="%.4f")
+            face_value = c7.number_input(
+                "face_value (USD)", min_value=1.0, value=float(preset["face_value"]), step=100.0
+            )
+            coupon_rate = c8.number_input(
+                "coupon_rate (decimal)",
+                min_value=0.0,
+                max_value=1.0,
+                value=float(preset["coupon_rate"]),
+                step=0.005,
+                format="%.4f",
+            )
 
             c9, c10, c11, c12 = st.columns(4)
             coupon_frequency = c9.selectbox(
                 "coupon_frequency",
                 (1, 2, 4, 12),
-                index=(1, 2, 4, 12).index(int(preset["coupon_frequency"])) if int(preset["coupon_frequency"]) in (1, 2, 4, 12) else 1,
+                index=(1, 2, 4, 12).index(int(preset["coupon_frequency"]))
+                if int(preset["coupon_frequency"]) in (1, 2, 4, 12)
+                else 1,
             )
             issue_d = c10.date_input("issue_date", value=date.fromisoformat(str(preset["issue_date"])))
             maturity_d = c11.date_input("maturity_date", value=date.fromisoformat(str(preset["maturity_date"])))
@@ -130,17 +145,46 @@ def main() -> None:
             zero_30 = k4.number_input("zero_30 (decimal)", value=float(curves[3]), step=0.001, format="%.5f")
 
             m1, m2, m3, m4 = st.columns(4)
-            benchmark_spread = m1.number_input("benchmark_credit_spread_bps", min_value=0.0, value=float(preset["benchmark_credit_spread_bps"]), step=5.0)
-            bid_ask = m2.number_input("bid_ask_spread_proxy_bps", min_value=0.0, value=float(preset["bid_ask_spread_proxy_bps"]), step=5.0)
-            market_vol = m3.number_input("market_volatility", min_value=0.0, value=float(preset["market_volatility"]), step=0.005, format="%.4f")
-            regime = m4.selectbox("market_regime", ("normal", "stress"), index=0 if preset["market_regime"] == "normal" else 1)
+            benchmark_spread = m1.number_input(
+                "benchmark_credit_spread_bps",
+                min_value=0.0,
+                value=float(preset["benchmark_credit_spread_bps"]),
+                step=5.0,
+            )
+            bid_ask = m2.number_input(
+                "bid_ask_spread_proxy_bps", min_value=0.0, value=float(preset["bid_ask_spread_proxy_bps"]), step=5.0
+            )
+            market_vol = m3.number_input(
+                "market_volatility", min_value=0.0, value=float(preset["market_volatility"]), step=0.005, format="%.4f"
+            )
+            regime = m4.selectbox(
+                "market_regime", ("normal", "stress"), index=0 if preset["market_regime"] == "normal" else 1
+            )
 
             h1, h2, h3, h4, h5 = st.columns(5)
             has_prior = h1.checkbox("Has prior trade", value=preset.get("days_since_last_trade") is not None)
-            days_stale = h2.number_input("days_since_last_trade", min_value=1, value=int(preset.get("days_since_last_trade") or 14), step=1)
-            last_price = h3.number_input("last_observed_price", min_value=0.01, value=float(preset.get("last_observed_price") or face_value), step=10.0)
-            hist_vol = h4.number_input("historical_trading_volume", min_value=0.0, value=float(preset.get("historical_trading_volume", 0.0)), step=10000.0)
-            hist_freq = h5.number_input("historical_trade_frequency", min_value=0.0, value=float(preset.get("historical_trade_frequency", 0.0)), step=0.01, format="%.4f")
+            days_stale = h2.number_input(
+                "days_since_last_trade", min_value=1, value=int(preset.get("days_since_last_trade") or 14), step=1
+            )
+            last_price = h3.number_input(
+                "last_observed_price",
+                min_value=0.01,
+                value=float(preset.get("last_observed_price") or face_value),
+                step=10.0,
+            )
+            hist_vol = h4.number_input(
+                "historical_trading_volume",
+                min_value=0.0,
+                value=float(preset.get("historical_trading_volume", 0.0)),
+                step=10000.0,
+            )
+            hist_freq = h5.number_input(
+                "historical_trade_frequency",
+                min_value=0.0,
+                value=float(preset.get("historical_trade_frequency", 0.0)),
+                step=0.01,
+                format="%.4f",
+            )
 
             submitted = st.form_submit_button("Value Bond")
 
@@ -172,12 +216,26 @@ def main() -> None:
                 )
                 _, results = predict_items([payload], bundle=bundle, api_url=api_url)
                 res = results[0]
+                if not res["actionable"]:
+                    st.warning(
+                        "Manual review required before using this valuation. OOD verification and finite intervals are required for actionability."
+                    )
                 m_cols = st.columns(5)
                 m_cols[0].metric("Status", res["status"])
-                m_cols[1].metric("Clean Price (USD)", f"${res['price']:,.2f}" if res["price"] is not None else "Suppressed")
-                m_cols[2].metric("Price / 100 Face", f"{res['normalized_price']:.3f}" if res["normalized_price"] is not None else "Suppressed")
-                m_cols[3].metric("DCF Baseline (USD)", f"${res['baseline_price']:,.2f}" if res["baseline_price"] is not None else "Suppressed")
-                m_cols[4].metric("Anomaly Score", f"{res['anomaly_score']:.4f}" if res["anomaly_score"] is not None else "N/A")
+                m_cols[1].metric(
+                    "Clean Price (USD)", f"${res['price']:,.2f}" if res["price"] is not None else "Suppressed"
+                )
+                m_cols[2].metric(
+                    "Price / 100 Face",
+                    f"{res['normalized_price']:.3f}" if res["normalized_price"] is not None else "Suppressed",
+                )
+                m_cols[3].metric(
+                    "DCF Baseline (USD)",
+                    f"${res['baseline_price']:,.2f}" if res["baseline_price"] is not None else "Suppressed",
+                )
+                m_cols[4].metric(
+                    "Anomaly Score", f"{res['anomaly_score']:.4f}" if res["anomaly_score"] is not None else "N/A"
+                )
 
                 st.write("**Reason codes:**", res["reason_codes"] or ["NONE (within reference)"])
                 if res["out_of_range"] or res["unfamiliar_categories"] or res["data_quality_warnings"]:
@@ -206,13 +264,15 @@ def main() -> None:
         if st.button("Run Batch Valuation"):
             try:
                 if uploaded is not None:
+                    if uploaded.size > 2_097_152:
+                        raise ValueError("Upload limit is 2 MiB")
                     lines = uploaded.getvalue().decode("utf-8").splitlines()
                 elif use_smoke and Path("data/sample/smoke/observations.jsonl").exists():
                     lines = Path("data/sample/smoke/observations.jsonl").read_text(encoding="utf-8").splitlines()
                 else:
                     st.warning("Upload a JSONL file or ensure data/sample/smoke/observations.jsonl exists.")
                     lines = []
-                raw_items = [json.loads(line) for line in lines if line.strip()][:max_rows]
+                raw_items = [json.loads(line) for line in [line for line in lines if line.strip()][:max_rows]]
                 if raw_items:
                     _, results = predict_items(raw_items, bundle=bundle, api_url=api_url)
                     summary, frame = summarize_batch(results)
@@ -223,8 +283,8 @@ def main() -> None:
                     kpis[3].metric("OOD Flagged", summary["ood_flagged"])
                     kpis[4].metric("Actionable", summary["actionable"])
 
-                    only_review = st.checkbox("Show review_required only", value=False)
-                    view = frame[frame["status"] == "review_required"] if only_review else frame
+                    only_review = st.checkbox("Show valuations needing review", value=False)
+                    view = frame[~frame["actionable"]] if only_review else frame
                     st.dataframe(view, use_container_width=True)
                     st.download_button(
                         "Download results CSV",
@@ -244,7 +304,13 @@ def main() -> None:
             st.info("reports/phase3_1/eligibility.csv not found locally.")
 
         st.subheader("Phase 6 Serving Benchmark")
-        if reports["phase6_benchmark"] is not None:
+        if reports["phase6_benchmark"] is not None and {
+            "end_to_end_sample_seconds",
+            "under_180s_gate",
+            "warm_singleton_median_ms",
+            "warm_api_single_median_ms",
+            "batch_scaling",
+        }.issubset(reports["phase6_benchmark"]):
             bench = reports["phase6_benchmark"]
             bcols = st.columns(4)
             bcols[0].metric("End-to-End Sample", f"{bench['end_to_end_sample_seconds']:.3f}s")
@@ -256,7 +322,9 @@ def main() -> None:
             st.info("reports/phase6/performance_benchmark.json not found locally.")
 
         st.subheader("Phase 6 Fresh Locked Holdout Evaluation")
-        if reports["phase6_holdout"] is not None:
+        if reports["phase6_holdout"] is not None and {"point_metrics", "interval_metrics", "trades_evaluated"}.issubset(
+            reports["phase6_holdout"]
+        ):
             holdout = reports["phase6_holdout"]
             norm = holdout["point_metrics"]["normalized"]
             hcols = st.columns(4)
@@ -276,6 +344,11 @@ def main() -> None:
                 for level, data in holdout["interval_metrics"].items()
             ]
             st.dataframe(pd.DataFrame(cov_rows), use_container_width=True)
+            st.subheader("Subgroup coverage gaps")
+            st.caption(
+                "Saved synthetic holdout results. Negative coverage gaps identify undercoverage; counts matter for interpretation."
+            )
+            st.dataframe(subgroup_coverage_table(holdout), use_container_width=True)
         else:
             st.info("reports/phase6_holdout/final_evaluation.json not found locally.")
 

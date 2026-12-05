@@ -1,4 +1,5 @@
 """Generate, validate and benchmark explicitly synthetic observations."""
+
 import argparse
 import json
 import platform
@@ -13,7 +14,13 @@ from src.data.simulation import SimulationConfig, simulate, validate_panel, chro
 
 def metrics(rows: list[dict]) -> dict:
     errors = [row["baseline_price"] - row["observed_transaction_price"] for row in rows]
-    return dict(count=len(errors), mae=mean(map(abs, errors)), rmse=mean([x*x for x in errors])**0.5, median_absolute_error=median(map(abs, errors)), mean_signed_error=mean(errors))
+    return dict(
+        count=len(errors),
+        mae=mean(map(abs, errors)),
+        rmse=mean([x * x for x in errors]) ** 0.5,
+        median_absolute_error=median(map(abs, errors)),
+        mean_signed_error=mean(errors),
+    )
 
 
 def main() -> None:
@@ -28,7 +35,9 @@ def main() -> None:
     if args.size == "smoke":
         config = SimulationConfig(seed=args.seed, bonds=24, issuers=8, weeks=20, stress_start=12, stress_end=17)
     if args.size == "stress":
-        config = SimulationConfig(seed=args.seed, bonds=100, issuers=20, weeks=26, stress_start=0, stress_end=26, namespace="stress")
+        config = SimulationConfig(
+            seed=args.seed, bonds=100, issuers=20, weeks=26, stress_start=0, stress_end=26, namespace="stress"
+        )
     args.output.mkdir(parents=True, exist_ok=True)
     if args.input:
         rows = [json.loads(line) for line in args.input.read_text().splitlines()]
@@ -47,15 +56,65 @@ def main() -> None:
         timings.append(perf_counter() - single_start)
     splits = chronological_split(rows)
     observed = [row for row in rows if row["observed_transaction_price"] is not None]
-    report = dict(data_source="synthetic", config=asdict(config) if not args.input else None, rows=len(rows), trades=len(observed), bonds=len({row["bond_id"] for row in rows}), environment=dict(python=platform.python_version(), platform=platform.platform(), processor=platform.processor(), logical_cpus=os.cpu_count()), metrics=metrics(observed), batch_seconds=pricing_seconds, rows_per_second=len(rows)/pricing_seconds, single_median_seconds=median(timings), single_p95_seconds=sorted(timings)[94], splits={name:dict(rows=len(part), trades=sum(row["observed_transaction_price"] is not None for row in part), start=part[0]["valuation_date"], end=part[-1]["valuation_date"]) for name, part in splits.items()})
-    report["groups"] = {field:{value:metrics([row for row in observed if row[field] == value]) for value in sorted({row[field] for row in observed})} for field in ("credit_rating", "liquidity_category", "market_regime")}
+    report = dict(
+        data_source="synthetic",
+        config=asdict(config) if not args.input else None,
+        rows=len(rows),
+        trades=len(observed),
+        bonds=len({row["bond_id"] for row in rows}),
+        environment=dict(
+            python=platform.python_version(),
+            platform=platform.platform(),
+            processor=platform.processor(),
+            logical_cpus=os.cpu_count(),
+        ),
+        metrics=metrics(observed),
+        batch_seconds=pricing_seconds,
+        rows_per_second=len(rows) / pricing_seconds,
+        single_median_seconds=median(timings),
+        single_p95_seconds=sorted(timings)[94],
+        splits={
+            name: dict(
+                rows=len(part),
+                trades=sum(row["observed_transaction_price"] is not None for row in part),
+                start=part[0]["valuation_date"],
+                end=part[-1]["valuation_date"],
+            )
+            for name, part in splits.items()
+        },
+    )
+    report["groups"] = {
+        field: {
+            value: metrics([row for row in observed if row[field] == value])
+            for value in sorted({row[field] for row in observed})
+        }
+        for field in ("credit_rating", "liquidity_category", "market_regime")
+    }
     for filename, records in (("observations.jsonl", rows), ("simulator_truth.jsonl", truths)):
         with (args.output / filename).open("w", encoding="utf-8") as stream:
             for row in records:
                 stream.write(json.dumps(row, allow_nan=False) + "\n")
     report["elapsed_seconds"] = perf_counter() - started
-    (args.output / "benchmark.json").write_text(json.dumps(report, indent=2, default=str, allow_nan=False), encoding="utf-8")
-    print(json.dumps({key:report[key] for key in ("rows", "trades", "metrics", "rows_per_second", "single_median_seconds", "elapsed_seconds", "splits")}, indent=2))
+    (args.output / "benchmark.json").write_text(
+        json.dumps(report, indent=2, default=str, allow_nan=False), encoding="utf-8"
+    )
+    print(
+        json.dumps(
+            {
+                key: report[key]
+                for key in (
+                    "rows",
+                    "trades",
+                    "metrics",
+                    "rows_per_second",
+                    "single_median_seconds",
+                    "elapsed_seconds",
+                    "splits",
+                )
+            },
+            indent=2,
+        )
+    )
 
 
 if __name__ == "__main__":

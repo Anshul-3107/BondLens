@@ -1,0 +1,1955 @@
+{
+  "candidates": {
+    "dcf": {
+      "normalized": {
+        "count": 3756,
+        "mae": 1.9950129777546115,
+        "rmse": 3.1434558048596433,
+        "median_absolute_error": 1.1116101691590785,
+        "mean_signed_error": -0.9843615904521889,
+        "r_squared": 0.9799181338965319
+      },
+      "currency": {
+        "count": 3756,
+        "mae": 107.17457816052284,
+        "rmse": 201.36306866141143,
+        "median_absolute_error": 44.10378442062165,
+        "mean_signed_error": -54.92497812372377,
+        "r_squared": 0.9969493259905667
+      },
+      "groups": {
+        "credit_rating": {
+          "A": {
+            "count": 504,
+            "mae": 1.0250589649156314,
+            "rmse": 1.513794328024515,
+            "median_absolute_error": 0.8173593283447147,
+            "mean_signed_error": -0.8884256980979451,
+            "r_squared": 0.9943627193669837
+          },
+          "AA": {
+            "count": 646,
+            "mae": 1.218850206712785,
+            "rmse": 1.7397786237408288,
+            "median_absolute_error": 0.888098615168964,
+            "mean_signed_error": -1.1855432568579471,
+            "r_squared": 0.9933839866112614
+          },
+          "AAA": {
+            "count": 570,
+            "mae": 1.3515429304672397,
+            "rmse": 2.0264342143115264,
+            "median_absolute_error": 0.8933969951991401,
+            "mean_signed_error": -1.331106512743185,
+            "r_squared": 0.9887278406606297
+          },
+          "B": {
+            "count": 531,
+            "mae": 2.7742766133115033,
+            "rmse": 3.971476612819457,
+            "median_absolute_error": 1.943407399935765,
+            "mean_signed_error": -0.09993866025798172,
+            "r_squared": 0.9521767444313843
+          },
+          "BB": {
+            "count": 694,
+            "mae": 1.8885289936530467,
+            "rmse": 2.911733180045844,
+            "median_absolute_error": 1.1731365121757094,
+            "mean_signed_error": -0.20530030239026836,
+            "r_squared": 0.9753827163511851
+          },
+          "BBB": {
+            "count": 357,
+            "mae": 1.123348018395515,
+            "rmse": 1.5686518099122984,
+            "median_absolute_error": 0.8448644249066319,
+            "mean_signed_error": -0.32878708654657257,
+            "r_squared": 0.9934185372514298
+          },
+          "CCC": {
+            "count": 454,
+            "mae": 4.920852591178931,
+            "rmse": 6.033255202532289,
+            "median_absolute_error": 4.297301925878763,
+            "mean_signed_error": -3.1100905227979,
+            "r_squared": 0.8374999470052942
+          }
+        },
+        "sector": {
+          "Banking": {
+            "count": 448,
+            "mae": 2.2485189003222663,
+            "rmse": 3.535293742189039,
+            "median_absolute_error": 1.3231963166600949,
+            "mean_signed_error": -0.9744152339832416,
+            "r_squared": 0.9715452424168918
+          },
+          "Consumer goods": {
+            "count": 427,
+            "mae": 2.1379514082090854,
+            "rmse": 3.6308381316380345,
+            "median_absolute_error": 0.887307839900231,
+            "mean_signed_error": -0.7730348990471864,
+            "r_squared": 0.9719338448735702
+          },
+          "Energy": {
+            "count": 487,
+            "mae": 1.8957066928647341,
+            "rmse": 2.7307515735781447,
+            "median_absolute_error": 1.1933525809336274,
+            "mean_signed_error": -1.6789398377583373,
+            "r_squared": 0.9861340072244257
+          },
+          "Financial services": {
+            "count": 450,
+            "mae": 2.0311563036423896,
+            "rmse": 3.019408567644471,
+            "median_absolute_error": 1.1624886344148777,
+            "mean_signed_error": -1.5209407112484672,
+            "r_squared": 0.9864203040605253
+          },
+          "Infrastructure": {
+            "count": 529,
+            "mae": 1.6638689449203132,
+            "rmse": 2.7820436554028527,
+            "median_absolute_error": 1.0334539633065134,
+            "mean_signed_error": -0.23906505425972463,
+            "r_squared": 0.9828571488134732
+          },
+          "Manufacturing": {
+            "count": 467,
+            "mae": 2.062520795972029,
+            "rmse": 3.068441160285561,
+            "median_absolute_error": 1.0994067699551948,
+            "mean_signed_error": -0.9618366072204219,
+            "r_squared": 0.9775344618673631
+          },
+          "Real estate": {
+            "count": 471,
+            "mae": 2.294399792219118,
+            "rmse": 3.603736603122607,
+            "median_absolute_error": 1.2521803494504837,
+            "mean_signed_error": -1.5352954969565902,
+            "r_squared": 0.9721888533718902
+          },
+          "Technology": {
+            "count": 477,
+            "mae": 1.7017847882924058,
+            "rmse": 2.7255967639229848,
+            "median_absolute_error": 0.9938920806578153,
+            "mean_signed_error": -0.272125571548793,
+            "r_squared": 0.9830475381212144
+          }
+        },
+        "liquidity_category": {
+          "high": {
+            "count": 2329,
+            "mae": 1.8776521960843502,
+            "rmse": 3.0884382286614716,
+            "median_absolute_error": 0.967346276688815,
+            "mean_signed_error": -0.8299947803372908,
+            "r_squared": 0.9814038255120158
+          },
+          "moderate": {
+            "count": 1194,
+            "mae": 1.9219113095686202,
+            "rmse": 2.9058349614467396,
+            "median_absolute_error": 1.2438030151207755,
+            "mean_signed_error": -0.9190978433003097,
+            "r_squared": 0.9808196573166896
+          },
+          "severe": {
+            "count": 233,
+            "mae": 3.54272393193535,
+            "rmse": 4.546930430134685,
+            "median_absolute_error": 2.885805846646363,
+            "mean_signed_error": -2.8618088645163136,
+            "r_squared": 0.9620854284980468
+          }
+        },
+        "market_regime": {
+          "normal": {
+            "count": 3298,
+            "mae": 1.6846222233741754,
+            "rmse": 2.626857469062514,
+            "median_absolute_error": 0.9999203549020095,
+            "mean_signed_error": -1.3176349108232572,
+            "r_squared": 0.985593364482116
+          },
+          "stress": {
+            "count": 458,
+            "mae": 4.230097492922031,
+            "rmse": 5.598807401611479,
+            "median_absolute_error": 3.1337500454891867,
+            "mean_signed_error": 1.4154973846215753,
+            "r_squared": 0.9416139150806134
+          }
+        },
+        "maturity": {
+          "5to10": {
+            "count": 1431,
+            "mae": 2.018688871664637,
+            "rmse": 3.0226166483641213,
+            "median_absolute_error": 1.140090057931161,
+            "mean_signed_error": -1.0667354128260924,
+            "r_squared": 0.981027490748889
+          },
+          "over10": {
+            "count": 1148,
+            "mae": 2.9011760314010955,
+            "rmse": 4.08910631273751,
+            "median_absolute_error": 1.8216492267873576,
+            "mean_signed_error": -1.8227300286082513,
+            "r_squared": 0.9799307116565258
+          },
+          "under5": {
+            "count": 1177,
+            "mae": 1.0823915760796667,
+            "rmse": 2.0288553377731593,
+            "median_absolute_error": 0.5451134861623927,
+            "mean_signed_error": -0.06649930768225167,
+            "r_squared": 0.9706855461924008
+          }
+        },
+        "bond_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.9950129777546115,
+            "rmse": 3.1434558048596433,
+            "median_absolute_error": 1.1116101691590785,
+            "mean_signed_error": -0.9843615904521889,
+            "r_squared": 0.9799181338965319
+          }
+        },
+        "issuer_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.9950129777546115,
+            "rmse": 3.1434558048596433,
+            "median_absolute_error": 1.1116101691590785,
+            "mean_signed_error": -0.9843615904521889,
+            "r_squared": 0.9799181338965319
+          }
+        }
+      },
+      "training_seconds": 1.2000000424450263e-06,
+      "nonpositive_predictions": 0,
+      "sensitivity": {
+        "rates": {
+          "count": 100,
+          "mean_change": -0.5266708041458419,
+          "min_change": -1.1499464984113672,
+          "max_change": -0.15838516970079297,
+          "violations": 0
+        },
+        "credit": {
+          "count": 100,
+          "mean_change": -0.5266708041458418,
+          "min_change": -1.1499464984113672,
+          "max_change": -0.15838516970079297,
+          "violations": 0
+        },
+        "liquidity": {
+          "count": 100,
+          "mean_change": -0.15844557251819374,
+          "min_change": -0.3463213039690629,
+          "max_change": -0.04754667481937247,
+          "violations": 0
+        },
+        "coupon": {
+          "count": 100,
+          "mean_change": 0.55179256426365,
+          "min_change": 0.1682323659299243,
+          "max_change": 1.0750530117913115,
+          "violations": 0
+        },
+        "maturity": {
+          "count": 100,
+          "mean_change": -1.3277266876440583,
+          "min_change": -7.158245487420686,
+          "max_change": 3.6360711632306675,
+          "violations": null
+        }
+      },
+      "batch_seconds": 0.23547999999982494,
+      "rows_per_second": 15950.39918465599,
+      "single_median_seconds": 0.0003185999999004707,
+      "single_p95_seconds": 0.0005079699999214427,
+      "artifact_bytes": 11195,
+      "relative_mae_improvement": 0.0
+    },
+    "ridge": {
+      "normalized": {
+        "count": 3756,
+        "mae": 1.374980938164274,
+        "rmse": 2.602998162354281,
+        "median_absolute_error": 0.7056415869778547,
+        "mean_signed_error": 0.5000673035625931,
+        "r_squared": 0.9862299006872499
+      },
+      "currency": {
+        "count": 3756,
+        "mae": 73.60171946588035,
+        "rmse": 166.98979914753616,
+        "median_absolute_error": 28.706821233485698,
+        "mean_signed_error": 25.112906375968564,
+        "r_squared": 0.997901948981561
+      },
+      "groups": {
+        "credit_rating": {
+          "A": {
+            "count": 504,
+            "mae": 0.7032104231785548,
+            "rmse": 0.9582520896358471,
+            "median_absolute_error": 0.5091868025586592,
+            "mean_signed_error": 0.07161920372510591,
+            "r_squared": 0.9977411080491964
+          },
+          "AA": {
+            "count": 646,
+            "mae": 0.6748219135739054,
+            "rmse": 0.8692826300459767,
+            "median_absolute_error": 0.5389007831335917,
+            "mean_signed_error": -0.1084155636090562,
+            "r_squared": 0.9983483029321043
+          },
+          "AAA": {
+            "count": 570,
+            "mae": 0.5780273528993639,
+            "rmse": 0.9573040423299632,
+            "median_absolute_error": 0.3544227558844213,
+            "mean_signed_error": -0.25210006035008065,
+            "r_squared": 0.9974843982638104
+          },
+          "B": {
+            "count": 531,
+            "mae": 2.353926738616641,
+            "rmse": 3.9360820133311667,
+            "median_absolute_error": 1.167978905180533,
+            "mean_signed_error": 1.8065753054035514,
+            "r_squared": 0.9530253669295825
+          },
+          "BB": {
+            "count": 694,
+            "mae": 1.5691231850547913,
+            "rmse": 2.9510518638374843,
+            "median_absolute_error": 0.7927237705067114,
+            "mean_signed_error": 0.6179276452191265,
+            "r_squared": 0.974713386920568
+          },
+          "BBB": {
+            "count": 357,
+            "mae": 1.1748545478918897,
+            "rmse": 1.742694300644238,
+            "median_absolute_error": 0.8242502237126246,
+            "mean_signed_error": 0.5298537585448911,
+            "r_squared": 0.9918770881665208
+          },
+          "CCC": {
+            "count": 454,
+            "mae": 2.833194142975273,
+            "rmse": 4.357672425687881,
+            "median_absolute_error": 1.8655499552716428,
+            "mean_signed_error": 1.0541831216800812,
+            "r_squared": 0.9152266636471379
+          }
+        },
+        "sector": {
+          "Banking": {
+            "count": 448,
+            "mae": 1.3908599961521837,
+            "rmse": 3.072243516917271,
+            "median_absolute_error": 0.48243794554504404,
+            "mean_signed_error": 0.6378844542108191,
+            "r_squared": 0.978511052050726
+          },
+          "Consumer goods": {
+            "count": 427,
+            "mae": 1.6494266263590063,
+            "rmse": 2.9377039242459104,
+            "median_absolute_error": 0.825017972125849,
+            "mean_signed_error": 0.5192264632542998,
+            "r_squared": 0.9816267835046986
+          },
+          "Energy": {
+            "count": 487,
+            "mae": 0.8749210067650633,
+            "rmse": 1.6017908253957969,
+            "median_absolute_error": 0.46005603083288804,
+            "mean_signed_error": -0.1631326807546629,
+            "r_squared": 0.9952291233506426
+          },
+          "Financial services": {
+            "count": 450,
+            "mae": 1.3087028376447263,
+            "rmse": 2.1725374806839772,
+            "median_absolute_error": 0.7917787671588101,
+            "mean_signed_error": 0.7663663432869505,
+            "r_squared": 0.9929695870523217
+          },
+          "Infrastructure": {
+            "count": 529,
+            "mae": 1.4825574503425236,
+            "rmse": 2.6709778309578764,
+            "median_absolute_error": 0.9227692963239207,
+            "mean_signed_error": 0.23402703030772817,
+            "r_squared": 0.9841985936792944
+          },
+          "Manufacturing": {
+            "count": 467,
+            "mae": 1.4817647417451416,
+            "rmse": 2.5441470928602095,
+            "median_absolute_error": 0.7706083225873357,
+            "mean_signed_error": 0.4742270933496781,
+            "r_squared": 0.9845557913466183
+          },
+          "Real estate": {
+            "count": 471,
+            "mae": 1.3480945767098451,
+            "rmse": 2.6666092621156805,
+            "median_absolute_error": 0.6387756220562721,
+            "mean_signed_error": 0.3924002279705945,
+            "r_squared": 0.9847723958186279
+          },
+          "Technology": {
+            "count": 477,
+            "mae": 1.4901584434430035,
+            "rmse": 2.9016761537709446,
+            "median_absolute_error": 0.7171344416371284,
+            "mean_signed_error": 1.2060099767971106,
+            "r_squared": 0.9807864573858276
+          }
+        },
+        "liquidity_category": {
+          "high": {
+            "count": 2329,
+            "mae": 1.327656522957673,
+            "rmse": 2.524666251597765,
+            "median_absolute_error": 0.6706816937752222,
+            "mean_signed_error": 0.4681727569647559,
+            "r_squared": 0.9875733598331892
+          },
+          "moderate": {
+            "count": 1194,
+            "mae": 1.3746459410320042,
+            "rmse": 2.620242667081205,
+            "median_absolute_error": 0.7264923464413187,
+            "mean_signed_error": 0.5088141806136073,
+            "r_squared": 0.9844045646974087
+          },
+          "severe": {
+            "count": 233,
+            "mae": 1.8497386617355323,
+            "rmse": 3.2138608207639106,
+            "median_absolute_error": 1.1767581931192055,
+            "mean_signed_error": 0.7740528307190384,
+            "r_squared": 0.9810580945720703
+          }
+        },
+        "market_regime": {
+          "normal": {
+            "count": 3298,
+            "mae": 0.9327601687755478,
+            "rmse": 1.3522283864733204,
+            "median_absolute_error": 0.6286696166592094,
+            "mean_signed_error": 0.05792966364091297,
+            "r_squared": 0.996182406803871
+          },
+          "stress": {
+            "count": 458,
+            "mae": 4.559356696775666,
+            "rmse": 6.5114422640657414,
+            "median_absolute_error": 2.6481952145491334,
+            "mean_signed_error": 3.683844457409102,
+            "r_squared": 0.9210280818646313
+          }
+        },
+        "maturity": {
+          "5to10": {
+            "count": 1431,
+            "mae": 1.348568346192737,
+            "rmse": 2.602005248666156,
+            "median_absolute_error": 0.6905485538957237,
+            "mean_signed_error": 0.46576394079311173,
+            "r_squared": 0.985940335104463
+          },
+          "over10": {
+            "count": 1148,
+            "mae": 1.6634320862509135,
+            "rmse": 2.9183773924592336,
+            "median_absolute_error": 0.9194363927303542,
+            "mean_signed_error": 0.5511473081330661,
+            "r_squared": 0.9897774775374626
+          },
+          "under5": {
+            "count": 1177,
+            "mae": 1.1257494182898524,
+            "rmse": 2.254652985182076,
+            "median_absolute_error": 0.5645447041383136,
+            "mean_signed_error": 0.49195198230195164,
+            "r_squared": 0.9637974584491317
+          }
+        },
+        "bond_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.374980938164274,
+            "rmse": 2.602998162354281,
+            "median_absolute_error": 0.7056415869778547,
+            "mean_signed_error": 0.5000673035625931,
+            "r_squared": 0.9862299006872499
+          }
+        },
+        "issuer_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.374980938164274,
+            "rmse": 2.602998162354281,
+            "median_absolute_error": 0.7056415869778547,
+            "mean_signed_error": 0.5000673035625931,
+            "r_squared": 0.9862299006872499
+          }
+        }
+      },
+      "training_seconds": 0.1676038000000517,
+      "nonpositive_predictions": 0,
+      "sensitivity": {
+        "rates": {
+          "count": 100,
+          "mean_change": -0.4495443692123981,
+          "min_change": -0.9387211289212303,
+          "max_change": -0.16049607972722413,
+          "violations": 0
+        },
+        "credit": {
+          "count": 100,
+          "mean_change": -0.3952175419846117,
+          "min_change": -0.8843943016934475,
+          "max_change": -0.1061692524994271,
+          "violations": 0
+        },
+        "liquidity": {
+          "count": 100,
+          "mean_change": -0.046644327754817354,
+          "min_change": -0.1940982432285523,
+          "max_change": 0.04039446411643155,
+          "violations": 23
+        },
+        "coupon": {
+          "count": 100,
+          "mean_change": 0.44191816318669624,
+          "min_change": 0.14088166088048126,
+          "max_change": 0.852598144069006,
+          "violations": 0
+        },
+        "maturity": {
+          "count": 100,
+          "mean_change": -0.9068830386275458,
+          "min_change": -5.483062102289821,
+          "max_change": 2.9888370765464742,
+          "violations": null
+        }
+      },
+      "batch_seconds": 0.24282999999968524,
+      "rows_per_second": 15467.611085964949,
+      "single_median_seconds": 0.0023546499999156367,
+      "single_p95_seconds": 0.0024838600000748555,
+      "artifact_bytes": 18305,
+      "feature_weights_noncausal": {
+        "numeric__coupon_rate": 0.2517949614587546,
+        "numeric__coupon_frequency": 0.019590866421014104,
+        "numeric__remaining_maturity_years": 0.5060138312614676,
+        "numeric__bond_age_years": 0.02192163284918973,
+        "numeric__zero_0": 0.10841828652935401,
+        "numeric__zero_1": -0.030130349804013676,
+        "numeric__zero_5": -0.03013034980212028,
+        "numeric__zero_30": -0.030130349804010317,
+        "numeric__curve_slope": 2.7359894114803617e-16,
+        "numeric__credit_bps": 0.4520298706495793,
+        "numeric__liquidity_bps": 0.1472826806742551,
+        "numeric__market_volatility": 0.0,
+        "numeric__days_since_last_trade": 0.17837677724812037,
+        "numeric__historical_trade_frequency": 0.07928967966804068,
+        "numeric__volume_face_multiple": -0.023795445624641396,
+        "numeric__bid_ask_spread_proxy_bps": 0.08564615478534697,
+        "numeric__last_price_100": 4.102367215258075,
+        "numeric__baseline_100": 19.001229991141052,
+        "numeric__accrued_100": 0.01834370667093893,
+        "numeric__missingindicator_days_since_last_trade": 0.03807555478040716,
+        "numeric__missingindicator_last_price_100": 0.038075554780457745,
+        "categorical__sector_Banking": 0.016786652951960013,
+        "categorical__sector_Consumer goods": -0.25329174935091786,
+        "categorical__sector_Energy": 0.10089005651111167,
+        "categorical__sector_Financial services": 0.5979633356719619,
+        "categorical__sector_Infrastructure": -0.8737995374959356,
+        "categorical__sector_Manufacturing": -0.35707918841897707,
+        "categorical__sector_Real estate": 0.4339303396682827,
+        "categorical__sector_Technology": 0.33460009046156236,
+        "categorical__credit_rating_A": 0.06158927925914624,
+        "categorical__credit_rating_AA": 0.28105258202123234,
+        "categorical__credit_rating_AAA": 0.38447780321859043,
+        "categorical__credit_rating_B": -0.27434987664890054,
+        "categorical__credit_rating_BB": -0.826766542722402,
+        "categorical__credit_rating_BBB": -0.17835857339810432,
+        "categorical__credit_rating_CCC": 0.552355328268015,
+        "categorical__market_regime_normal": 0.0
+      },
+      "relative_mae_improvement": 0.31079098056203325
+    },
+    "forest": {
+      "normalized": {
+        "count": 3756,
+        "mae": 1.0972465686976924,
+        "rmse": 2.621690596250918,
+        "median_absolute_error": 0.3885808781255662,
+        "mean_signed_error": 0.6528002081698839,
+        "r_squared": 0.9860314212010386
+      },
+      "currency": {
+        "count": 3756,
+        "mae": 59.113035845574714,
+        "rmse": 168.35868366613653,
+        "median_absolute_error": 15.439963517318802,
+        "mean_signed_error": 34.73130394015409,
+        "r_squared": 0.9978674108119625
+      },
+      "groups": {
+        "credit_rating": {
+          "A": {
+            "count": 504,
+            "mae": 0.6659189342476117,
+            "rmse": 1.2791597402793464,
+            "median_absolute_error": 0.31581016450883936,
+            "mean_signed_error": 0.3579464767569803,
+            "r_squared": 0.9959748184605645
+          },
+          "AA": {
+            "count": 646,
+            "mae": 0.46332197980301254,
+            "rmse": 0.8051419107750525,
+            "median_absolute_error": 0.2409883513494293,
+            "mean_signed_error": 0.20912602920118095,
+            "r_squared": 0.998583054121195
+          },
+          "AAA": {
+            "count": 570,
+            "mae": 0.3624425692053147,
+            "rmse": 0.652699070434237,
+            "median_absolute_error": 0.21768857228911997,
+            "mean_signed_error": 0.0039011306983843795,
+            "r_squared": 0.9988305865391386
+          },
+          "B": {
+            "count": 531,
+            "mae": 1.934697676611913,
+            "rmse": 3.8086575478698363,
+            "median_absolute_error": 0.7800210693599752,
+            "mean_signed_error": 1.3161529795804596,
+            "r_squared": 0.956017595441875
+          },
+          "BB": {
+            "count": 694,
+            "mae": 1.4602060494085345,
+            "rmse": 3.320312560046533,
+            "median_absolute_error": 0.4887607012420432,
+            "mean_signed_error": 0.9542951196825693,
+            "r_squared": 0.9679893188527025
+          },
+          "BBB": {
+            "count": 357,
+            "mae": 1.1575521937009272,
+            "rmse": 2.42582842306403,
+            "median_absolute_error": 0.42953573319765326,
+            "mean_signed_error": 0.768699615411782,
+            "r_squared": 0.9842605526818208
+          },
+          "CCC": {
+            "count": 454,
+            "mae": 1.8189055243310182,
+            "rmse": 3.8915014780991712,
+            "median_absolute_error": 0.7192293516877797,
+            "mean_signed_error": 1.098259229778835,
+            "r_squared": 0.932394113135338
+          }
+        },
+        "sector": {
+          "Banking": {
+            "count": 448,
+            "mae": 1.1526413702811642,
+            "rmse": 2.92337639867455,
+            "median_absolute_error": 0.3959417196680235,
+            "mean_signed_error": 0.7511556060354679,
+            "r_squared": 0.980543113121734
+          },
+          "Consumer goods": {
+            "count": 427,
+            "mae": 1.3033711387886673,
+            "rmse": 2.86632072398582,
+            "median_absolute_error": 0.5041884883382437,
+            "mean_signed_error": 0.7381251664970103,
+            "r_squared": 0.9825088359497172
+          },
+          "Energy": {
+            "count": 487,
+            "mae": 0.6944171720114083,
+            "rmse": 1.63901312912475,
+            "median_absolute_error": 0.3066962881255222,
+            "mean_signed_error": 0.1793800767039935,
+            "r_squared": 0.9950048164713995
+          },
+          "Financial services": {
+            "count": 450,
+            "mae": 1.0655690685499546,
+            "rmse": 2.339186176437034,
+            "median_absolute_error": 0.4360448379636992,
+            "mean_signed_error": 0.6231271278948983,
+            "r_squared": 0.9918496575378787
+          },
+          "Infrastructure": {
+            "count": 529,
+            "mae": 1.2483926540829262,
+            "rmse": 2.827897628923233,
+            "median_absolute_error": 0.42932120541020424,
+            "mean_signed_error": 0.9005006753038672,
+            "r_squared": 0.9822873907691975
+          },
+          "Manufacturing": {
+            "count": 467,
+            "mae": 0.881343021134443,
+            "rmse": 2.229547067991303,
+            "median_absolute_error": 0.3175855926740496,
+            "mean_signed_error": 0.4834799242762261,
+            "r_squared": 0.9881391854148389
+          },
+          "Real estate": {
+            "count": 471,
+            "mae": 1.1116302877177993,
+            "rmse": 2.7982730979209047,
+            "median_absolute_error": 0.3368232250159764,
+            "mean_signed_error": 0.6094631336369543,
+            "r_squared": 0.9832315466304361
+          },
+          "Technology": {
+            "count": 477,
+            "mae": 1.331411504964443,
+            "rmse": 3.060772070842565,
+            "median_absolute_error": 0.4841376241405442,
+            "mean_signed_error": 0.9292410934269887,
+            "r_squared": 0.9786217797924236
+          }
+        },
+        "liquidity_category": {
+          "high": {
+            "count": 2329,
+            "mae": 0.9841081016258385,
+            "rmse": 2.4491163608108533,
+            "median_absolute_error": 0.35097702669058606,
+            "mean_signed_error": 0.575635079382307,
+            "r_squared": 0.9883059589894382
+          },
+          "moderate": {
+            "count": 1194,
+            "mae": 1.1815509490432494,
+            "rmse": 2.783491964093789,
+            "median_absolute_error": 0.4213067298249129,
+            "mean_signed_error": 0.7577386254976436,
+            "r_squared": 0.982400739626454
+          },
+          "severe": {
+            "count": 233,
+            "mae": 1.7961309449970622,
+            "rmse": 3.337473738206249,
+            "median_absolute_error": 1.062361343425252,
+            "mean_signed_error": 0.8863672238648297,
+            "r_squared": 0.9795729690275943
+          }
+        },
+        "market_regime": {
+          "normal": {
+            "count": 3298,
+            "mae": 0.5136111442545058,
+            "rmse": 0.7737729037288948,
+            "median_absolute_error": 0.3311041547282265,
+            "mean_signed_error": 0.060308978906412625,
+            "r_squared": 0.9987499810824977
+          },
+          "stress": {
+            "count": 458,
+            "mae": 5.2999313499501595,
+            "rmse": 7.21494341448207,
+            "median_absolute_error": 3.6411634297936075,
+            "mean_signed_error": 4.919254518455754,
+            "r_squared": 0.9030418864415849
+          }
+        },
+        "maturity": {
+          "5to10": {
+            "count": 1431,
+            "mae": 1.1625860917842243,
+            "rmse": 2.7715372827260825,
+            "median_absolute_error": 0.41713261214958663,
+            "mean_signed_error": 0.6954715013949256,
+            "r_squared": 0.9840485530713993
+          },
+          "over10": {
+            "count": 1148,
+            "mae": 1.3066032905227607,
+            "rmse": 2.9418895495682302,
+            "median_absolute_error": 0.49738177283157015,
+            "mean_signed_error": 0.7405493849750006,
+            "r_squared": 0.9896120967547729
+          },
+          "under5": {
+            "count": 1177,
+            "mae": 0.8136081879058445,
+            "rmse": 2.0379259268992396,
+            "median_absolute_error": 0.27640809806742084,
+            "mean_signed_error": 0.51533319408551,
+            "r_squared": 0.9704228426360748
+          }
+        },
+        "bond_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.0972465686976924,
+            "rmse": 2.621690596250918,
+            "median_absolute_error": 0.3885808781255662,
+            "mean_signed_error": 0.6528002081698839,
+            "r_squared": 0.9860314212010386
+          }
+        },
+        "issuer_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.0972465686976924,
+            "rmse": 2.621690596250918,
+            "median_absolute_error": 0.3885808781255662,
+            "mean_signed_error": 0.6528002081698839,
+            "r_squared": 0.9860314212010386
+          }
+        }
+      },
+      "training_seconds": 30.958189500000117,
+      "nonpositive_predictions": 0,
+      "sensitivity": {
+        "rates": {
+          "count": 100,
+          "mean_change": -0.20335057159153877,
+          "min_change": -1.1172491118516064,
+          "max_change": 0.11670044279001957,
+          "violations": 10
+        },
+        "credit": {
+          "count": 100,
+          "mean_change": -0.1748416867997166,
+          "min_change": -1.0729482632936822,
+          "max_change": 0.2147253123991817,
+          "violations": 8
+        },
+        "liquidity": {
+          "count": 100,
+          "mean_change": -0.0254816134077889,
+          "min_change": -0.5195936715694245,
+          "max_change": 0.20748592621943374,
+          "violations": 49
+        },
+        "coupon": {
+          "count": 100,
+          "mean_change": 0.14937372644099342,
+          "min_change": -0.055026225097506654,
+          "max_change": 0.864938586802424,
+          "violations": 12
+        },
+        "maturity": {
+          "count": 100,
+          "mean_change": -0.12082348938919836,
+          "min_change": -2.5443024213433887,
+          "max_change": 2.6733849090153115,
+          "violations": null
+        }
+      },
+      "batch_seconds": 0.29336349999994127,
+      "rows_per_second": 12803.228758863157,
+      "single_median_seconds": 0.0044304499997451785,
+      "single_p95_seconds": 0.004899484999941707,
+      "artifact_bytes": 41150255,
+      "feature_weights_noncausal": {
+        "numeric__coupon_rate": 0.00020102633597754386,
+        "numeric__coupon_frequency": 2.373208379639719e-05,
+        "numeric__remaining_maturity_years": 0.00023748715505834026,
+        "numeric__bond_age_years": 0.00012365478635454987,
+        "numeric__zero_0": 8.465865283086691e-05,
+        "numeric__zero_1": 3.011882618146034e-05,
+        "numeric__zero_5": 2.927997049247208e-05,
+        "numeric__zero_30": 3.085832889877457e-05,
+        "numeric__curve_slope": 0.0,
+        "numeric__credit_bps": 8.001104042456111e-05,
+        "numeric__liquidity_bps": 0.00015752095302465488,
+        "numeric__market_volatility": 0.0,
+        "numeric__days_since_last_trade": 5.395740899787355e-05,
+        "numeric__historical_trade_frequency": 4.206200490267952e-05,
+        "numeric__volume_face_multiple": 0.00011340279754458042,
+        "numeric__bid_ask_spread_proxy_bps": 1.674588375993837e-05,
+        "numeric__last_price_100": 0.0626255391103237,
+        "numeric__baseline_100": 0.9354722730903136,
+        "numeric__accrued_100": 0.00015206580768792175,
+        "numeric__missingindicator_days_since_last_trade": 0.0001899784983984817,
+        "numeric__missingindicator_last_price_100": 0.00019290909811634662,
+        "categorical__sector_Banking": 1.1051966027591313e-05,
+        "categorical__sector_Consumer goods": 6.626750443939407e-06,
+        "categorical__sector_Energy": 7.665860281035706e-06,
+        "categorical__sector_Financial services": 6.796084216844641e-06,
+        "categorical__sector_Infrastructure": 1.066332756482011e-05,
+        "categorical__sector_Manufacturing": 1.9767803756632288e-05,
+        "categorical__sector_Real estate": 8.354893504228364e-06,
+        "categorical__sector_Technology": 2.332969784809747e-05,
+        "categorical__credit_rating_A": 3.471834013150111e-06,
+        "categorical__credit_rating_AA": 1.8928325433138965e-06,
+        "categorical__credit_rating_AAA": 7.22695127151031e-07,
+        "categorical__credit_rating_B": 1.2758259668440373e-05,
+        "categorical__credit_rating_BB": 1.1775454628773978e-05,
+        "categorical__credit_rating_BBB": 3.2915624468258113e-06,
+        "categorical__credit_rating_CCC": 1.4549144844426554e-05,
+        "categorical__market_regime_normal": 0.0
+      },
+      "relative_mae_improvement": 0.4500052977436547
+    },
+    "xgboost": {
+      "normalized": {
+        "count": 3756,
+        "mae": 1.1315610840199208,
+        "rmse": 2.5008846506084588,
+        "median_absolute_error": 0.4951993635339704,
+        "mean_signed_error": 0.423749525044405,
+        "r_squared": 0.9872890891848352
+      },
+      "currency": {
+        "count": 3756,
+        "mae": 61.34996961408606,
+        "rmse": 161.00316283173782,
+        "median_absolute_error": 19.3774670130735,
+        "mean_signed_error": 21.569064540346954,
+        "r_squared": 0.9980496840374112
+      },
+      "groups": {
+        "credit_rating": {
+          "A": {
+            "count": 504,
+            "mae": 0.6671511951624214,
+            "rmse": 1.0952619749241101,
+            "median_absolute_error": 0.4008069106624177,
+            "mean_signed_error": 0.11231504159875953,
+            "r_squared": 0.9970489815259539
+          },
+          "AA": {
+            "count": 646,
+            "mae": 0.4899731004239936,
+            "rmse": 0.6891297361984682,
+            "median_absolute_error": 0.3459228599677857,
+            "mean_signed_error": -0.09979338617854953,
+            "r_squared": 0.9989619688769481
+          },
+          "AAA": {
+            "count": 570,
+            "mae": 0.5636269562935285,
+            "rmse": 1.0011029127428195,
+            "median_absolute_error": 0.3435580236616005,
+            "mean_signed_error": -0.34465859449263714,
+            "r_squared": 0.9972489432444114
+          },
+          "B": {
+            "count": 531,
+            "mae": 1.9153240441874904,
+            "rmse": 3.7158082899085616,
+            "median_absolute_error": 0.8066571339849418,
+            "mean_signed_error": 1.3054828270672432,
+            "r_squared": 0.9581359040476836
+          },
+          "BB": {
+            "count": 694,
+            "mae": 1.453127717284461,
+            "rmse": 3.081065219791106,
+            "median_absolute_error": 0.5981421702985372,
+            "mean_signed_error": 0.7117321131517591,
+            "r_squared": 0.9724362208188987
+          },
+          "BBB": {
+            "count": 357,
+            "mae": 1.1581896609563227,
+            "rmse": 2.185264991102978,
+            "median_absolute_error": 0.568999578258996,
+            "mean_signed_error": 0.4874021432462514,
+            "r_squared": 0.9872274522754578
+          },
+          "CCC": {
+            "count": 454,
+            "mae": 1.84389389655368,
+            "rmse": 3.750009635354769,
+            "median_absolute_error": 0.7612964250138106,
+            "mean_signed_error": 0.9576262744366029,
+            "r_squared": 0.9372209293904677
+          }
+        },
+        "sector": {
+          "Banking": {
+            "count": 448,
+            "mae": 1.2144013983349846,
+            "rmse": 2.881733939774695,
+            "median_absolute_error": 0.473194774727844,
+            "mean_signed_error": 0.5332871151017875,
+            "r_squared": 0.9810934780179973
+          },
+          "Consumer goods": {
+            "count": 427,
+            "mae": 1.3648277010970002,
+            "rmse": 2.7078122790401964,
+            "median_absolute_error": 0.6495739778337679,
+            "mean_signed_error": 0.27845479824932384,
+            "r_squared": 0.9843898796192526
+          },
+          "Energy": {
+            "count": 487,
+            "mae": 0.8040014044060143,
+            "rmse": 1.5549808756056247,
+            "median_absolute_error": 0.44081402544237847,
+            "mean_signed_error": -0.09913271890971367,
+            "r_squared": 0.9955038924779522
+          },
+          "Financial services": {
+            "count": 450,
+            "mae": 1.0737312844472386,
+            "rmse": 2.127296328529938,
+            "median_absolute_error": 0.5465858748266257,
+            "mean_signed_error": 0.4475431188563178,
+            "r_squared": 0.9932593424977706
+          },
+          "Infrastructure": {
+            "count": 529,
+            "mae": 1.197406612142228,
+            "rmse": 2.6582023823305247,
+            "median_absolute_error": 0.4909231791964004,
+            "mean_signed_error": 0.6492041552364988,
+            "r_squared": 0.9843493903456022
+          },
+          "Manufacturing": {
+            "count": 467,
+            "mae": 0.9289053944493431,
+            "rmse": 2.142473031136413,
+            "median_absolute_error": 0.44706629200481274,
+            "mean_signed_error": 0.27449662330880814,
+            "r_squared": 0.9890475329784
+          },
+          "Real estate": {
+            "count": 471,
+            "mae": 1.1445155724041165,
+            "rmse": 2.6495664101062384,
+            "median_absolute_error": 0.4738252574043429,
+            "mean_signed_error": 0.4223810185505579,
+            "r_squared": 0.9849664193521083
+          },
+          "Technology": {
+            "count": 477,
+            "mae": 1.3465171135763603,
+            "rmse": 2.9808389415530074,
+            "median_absolute_error": 0.530743227210877,
+            "mean_signed_error": 0.8597761830812932,
+            "r_squared": 0.9797237989437423
+          }
+        },
+        "liquidity_category": {
+          "high": {
+            "count": 2329,
+            "mae": 1.0417922934424682,
+            "rmse": 2.358228830928785,
+            "median_absolute_error": 0.460134333745259,
+            "mean_signed_error": 0.35493626637283665,
+            "r_squared": 0.989157793796111
+          },
+          "moderate": {
+            "count": 1194,
+            "mae": 1.1996166936651482,
+            "rmse": 2.628068813482534,
+            "median_absolute_error": 0.5287779843883698,
+            "mean_signed_error": 0.5004716717977244,
+            "r_squared": 0.9843112646117088
+          },
+          "severe": {
+            "count": 233,
+            "mae": 1.6801152271035529,
+            "rmse": 3.13695053588024,
+            "median_absolute_error": 0.9794422775386806,
+            "mean_signed_error": 0.7184269337251742,
+            "r_squared": 0.9819538370423079
+          }
+        },
+        "market_regime": {
+          "normal": {
+            "count": 3298,
+            "mae": 0.6057898433632004,
+            "rmse": 0.8408508997581996,
+            "median_absolute_error": 0.44369514143722455,
+            "mean_signed_error": -0.11365833984925987,
+            "r_squared": 0.9985238600389412
+          },
+          "stress": {
+            "count": 458,
+            "mae": 4.917573205604778,
+            "rmse": 6.797095282636735,
+            "median_absolute_error": 3.3593780500106334,
+            "mean_signed_error": 4.2935555041258615,
+            "r_squared": 0.91394719834388
+          }
+        },
+        "maturity": {
+          "5to10": {
+            "count": 1431,
+            "mae": 1.1704101427667581,
+            "rmse": 2.623603524128099,
+            "median_absolute_error": 0.5075488280611467,
+            "mean_signed_error": 0.4682780464818029,
+            "r_squared": 0.985705958314919
+          },
+          "over10": {
+            "count": 1148,
+            "mae": 1.366379827021905,
+            "rmse": 2.794825711355128,
+            "median_absolute_error": 0.6605635666942753,
+            "mean_signed_error": 0.4926539660837923,
+            "r_squared": 0.9906247117624831
+          },
+          "under5": {
+            "count": 1177,
+            "mae": 0.8552952216299449,
+            "rmse": 1.9928791281987461,
+            "median_absolute_error": 0.37431215809959895,
+            "mean_signed_error": 0.3024049095047851,
+            "r_squared": 0.9717159523384213
+          }
+        },
+        "bond_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.1315610840199208,
+            "rmse": 2.5008846506084588,
+            "median_absolute_error": 0.4951993635339704,
+            "mean_signed_error": 0.423749525044405,
+            "r_squared": 0.9872890891848352
+          }
+        },
+        "issuer_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.1315610840199208,
+            "rmse": 2.5008846506084588,
+            "median_absolute_error": 0.4951993635339704,
+            "mean_signed_error": 0.423749525044405,
+            "r_squared": 0.9872890891848352
+          }
+        }
+      },
+      "training_seconds": 2.9280954999999267,
+      "nonpositive_predictions": 0,
+      "sensitivity": {
+        "rates": {
+          "count": 100,
+          "mean_change": -0.3119157028198242,
+          "min_change": -3.1911468505859375,
+          "max_change": 0.39575958251953125,
+          "violations": 29
+        },
+        "credit": {
+          "count": 100,
+          "mean_change": -0.2644026565551758,
+          "min_change": -3.097747802734375,
+          "max_change": 0.306671142578125,
+          "violations": 5
+        },
+        "liquidity": {
+          "count": 100,
+          "mean_change": -0.09085109710693359,
+          "min_change": -3.100616455078125,
+          "max_change": 0.08074951171875,
+          "violations": 40
+        },
+        "coupon": {
+          "count": 100,
+          "mean_change": 0.17475635528564454,
+          "min_change": -0.20319366455078125,
+          "max_change": 1.2828369140625,
+          "violations": 2
+        },
+        "maturity": {
+          "count": 100,
+          "mean_change": -0.20848827362060546,
+          "min_change": -3.5385513305664062,
+          "max_change": 3.11004638671875,
+          "violations": null
+        }
+      },
+      "batch_seconds": 0.28650699999980134,
+      "rows_per_second": 13109.627338957178,
+      "single_median_seconds": 0.002551350000203456,
+      "single_p95_seconds": 0.002917734999709865,
+      "artifact_bytes": 1364616,
+      "feature_weights_noncausal": {
+        "numeric__coupon_rate": 0.001950151869095862,
+        "numeric__coupon_frequency": 0.00022050943516660482,
+        "numeric__remaining_maturity_years": 0.00047433306463062763,
+        "numeric__bond_age_years": 0.00013796667917631567,
+        "numeric__zero_0": 0.00023421717924065888,
+        "numeric__zero_1": 0.0002224855124950409,
+        "numeric__zero_5": 0.0,
+        "numeric__zero_30": 0.0,
+        "numeric__curve_slope": 0.0,
+        "numeric__credit_bps": 0.0003285296552348882,
+        "numeric__liquidity_bps": 0.00039984475006349385,
+        "numeric__market_volatility": 0.0,
+        "numeric__days_since_last_trade": 0.00027079510618932545,
+        "numeric__historical_trade_frequency": 0.0012919410364702344,
+        "numeric__volume_face_multiple": 7.819589518476278e-05,
+        "numeric__bid_ask_spread_proxy_bps": 0.0005279765464365482,
+        "numeric__last_price_100": 0.037949156016111374,
+        "numeric__baseline_100": 0.9466585516929626,
+        "numeric__accrued_100": 0.000645491702016443,
+        "numeric__missingindicator_days_since_last_trade": 0.004579223692417145,
+        "numeric__missingindicator_last_price_100": 0.0,
+        "categorical__sector_Banking": 0.00026652292581275105,
+        "categorical__sector_Consumer goods": 0.00027826474979519844,
+        "categorical__sector_Energy": 0.00022261033882386982,
+        "categorical__sector_Financial services": 0.0002622329047881067,
+        "categorical__sector_Infrastructure": 0.00032269570510834455,
+        "categorical__sector_Manufacturing": 0.0004520243965089321,
+        "categorical__sector_Real estate": 0.00018018887203652412,
+        "categorical__sector_Technology": 0.0003442465967964381,
+        "categorical__credit_rating_A": 0.0002922245184890926,
+        "categorical__credit_rating_AA": 5.399225847213529e-05,
+        "categorical__credit_rating_AAA": 0.0,
+        "categorical__credit_rating_B": 0.00030341342790052295,
+        "categorical__credit_rating_BB": 0.000610277580562979,
+        "categorical__credit_rating_BBB": 0.00044195278314873576,
+        "categorical__credit_rating_CCC": 0.0,
+        "categorical__market_regime_normal": 0.0
+      },
+      "relative_mae_improvement": 0.4328051513261364
+    },
+    "hybrid": {
+      "normalized": {
+        "count": 3756,
+        "mae": 1.1252592055794095,
+        "rmse": 2.3515722266431283,
+        "median_absolute_error": 0.5054184694453809,
+        "mean_signed_error": 0.4844773358920245,
+        "r_squared": 0.9887615609639538
+      },
+      "currency": {
+        "count": 3756,
+        "mae": 60.944545379374205,
+        "rmse": 152.9819821114113,
+        "median_absolute_error": 19.744021592725858,
+        "mean_signed_error": 25.585824144281222,
+        "r_squared": 0.9982391728449825
+      },
+      "groups": {
+        "credit_rating": {
+          "A": {
+            "count": 504,
+            "mae": 0.5461921449348937,
+            "rmse": 0.7680229201811815,
+            "median_absolute_error": 0.41663290743258585,
+            "mean_signed_error": 0.1410774984372287,
+            "r_squared": 0.9985489436777636
+          },
+          "AA": {
+            "count": 646,
+            "mae": 0.45727101379938484,
+            "rmse": 0.7218986338099541,
+            "median_absolute_error": 0.28831932547906547,
+            "mean_signed_error": -0.15669604022224692,
+            "r_squared": 0.9988609026688736
+          },
+          "AAA": {
+            "count": 570,
+            "mae": 0.5589615219304167,
+            "rmse": 1.1230868422396982,
+            "median_absolute_error": 0.2590924032294595,
+            "mean_signed_error": -0.36496394956444156,
+            "r_squared": 0.9965376674499399
+          },
+          "B": {
+            "count": 531,
+            "mae": 2.094876551570856,
+            "rmse": 3.638507859322814,
+            "median_absolute_error": 1.0138914068806884,
+            "mean_signed_error": 1.6941357858540058,
+            "r_squared": 0.9598595947026916
+          },
+          "BB": {
+            "count": 694,
+            "mae": 1.3876304703787363,
+            "rmse": 2.7356952044091574,
+            "median_absolute_error": 0.6568990633224772,
+            "mean_signed_error": 0.6671464223601767,
+            "r_squared": 0.9782693660000447
+          },
+          "BBB": {
+            "count": 357,
+            "mae": 0.9488759847032842,
+            "rmse": 1.6486111090116775,
+            "median_absolute_error": 0.4940338830889459,
+            "mean_signed_error": 0.6326485288619775,
+            "r_squared": 0.9927304795667676
+          },
+          "CCC": {
+            "count": 454,
+            "mae": 2.033136279357481,
+            "rmse": 3.70241981360233,
+            "median_absolute_error": 1.103415270934633,
+            "mean_signed_error": 1.0339375846326395,
+            "r_squared": 0.9388042252144608
+          }
+        },
+        "sector": {
+          "Banking": {
+            "count": 448,
+            "mae": 1.2194873302754827,
+            "rmse": 2.8785805998279956,
+            "median_absolute_error": 0.4001170098329965,
+            "mean_signed_error": 0.6607871420764473,
+            "r_squared": 0.9811348323368632
+          },
+          "Consumer goods": {
+            "count": 427,
+            "mae": 1.2968091657770553,
+            "rmse": 2.544611995104629,
+            "median_absolute_error": 0.5946218101904179,
+            "mean_signed_error": 0.45891992757940014,
+            "r_squared": 0.986214824935016
+          },
+          "Energy": {
+            "count": 487,
+            "mae": 0.7661276745855562,
+            "rmse": 1.5166181705747683,
+            "median_absolute_error": 0.39490421659959907,
+            "mean_signed_error": -0.2136809073883859,
+            "r_squared": 0.995723001535596
+          },
+          "Financial services": {
+            "count": 450,
+            "mae": 1.1388289168698602,
+            "rmse": 2.017861927160091,
+            "median_absolute_error": 0.6736446614426441,
+            "mean_signed_error": 0.6949264264307419,
+            "r_squared": 0.9939350228060618
+          },
+          "Infrastructure": {
+            "count": 529,
+            "mae": 1.1474815104438638,
+            "rmse": 2.444306094607254,
+            "median_absolute_error": 0.5533401038541399,
+            "mean_signed_error": 0.5558440593481535,
+            "r_squared": 0.9867667549350067
+          },
+          "Manufacturing": {
+            "count": 467,
+            "mae": 1.1129921287274556,
+            "rmse": 2.1402117752690026,
+            "median_absolute_error": 0.46607685244151753,
+            "mean_signed_error": 0.43252696543108654,
+            "r_squared": 0.9890706401636422
+          },
+          "Real estate": {
+            "count": 471,
+            "mae": 1.0373938264452092,
+            "rmse": 2.319783493894251,
+            "median_absolute_error": 0.43566539927887504,
+            "mean_signed_error": 0.41160127158823606,
+            "r_squared": 0.9884758813546464
+          },
+          "Technology": {
+            "count": 477,
+            "mae": 1.3111761276629383,
+            "rmse": 2.711272138098938,
+            "median_absolute_error": 0.5888191047539522,
+            "mean_signed_error": 0.8996967205839671,
+            "r_squared": 0.9832252603349275
+          }
+        },
+        "liquidity_category": {
+          "high": {
+            "count": 2329,
+            "mae": 1.0552109353001418,
+            "rmse": 2.232495613069123,
+            "median_absolute_error": 0.45892310398731695,
+            "mean_signed_error": 0.450578602707559,
+            "r_squared": 0.9902831163657188
+          },
+          "moderate": {
+            "count": 1194,
+            "mae": 1.1697589189884576,
+            "rmse": 2.4598311191283413,
+            "median_absolute_error": 0.5361411212199414,
+            "mean_signed_error": 0.5390566174004153,
+            "r_squared": 0.986255623106505
+          },
+          "severe": {
+            "count": 233,
+            "mae": 1.597404114034397,
+            "rmse": 2.88390113585501,
+            "median_absolute_error": 0.9266417582213649,
+            "mean_signed_error": 0.5436296426113457,
+            "r_squared": 0.9847478780342808
+          }
+        },
+        "market_regime": {
+          "normal": {
+            "count": 3298,
+            "mae": 0.6417255622245781,
+            "rmse": 0.9260489022555186,
+            "median_absolute_error": 0.42786021262271845,
+            "mean_signed_error": 0.09704430839189994,
+            "r_squared": 0.9982095698054616
+          },
+          "stress": {
+            "count": 458,
+            "mae": 4.607123737859397,
+            "rmse": 6.258970779483883,
+            "median_absolute_error": 3.1005812157682158,
+            "mean_signed_error": 3.2743335033492538,
+            "r_squared": 0.9270333938758442
+          }
+        },
+        "maturity": {
+          "5to10": {
+            "count": 1431,
+            "mae": 1.1767214544734712,
+            "rmse": 2.466102287274011,
+            "median_absolute_error": 0.533629146875569,
+            "mean_signed_error": 0.5423579161677664,
+            "r_squared": 0.9873706556422516
+          },
+          "over10": {
+            "count": 1148,
+            "mae": 1.340939353334336,
+            "rmse": 2.598066316972837,
+            "median_absolute_error": 0.6550330128016277,
+            "mean_signed_error": 0.48438542188345524,
+            "r_squared": 0.9918983097709768
+          },
+          "under5": {
+            "count": 1177,
+            "mae": 0.8523252312463111,
+            "rmse": 1.9154775785227753,
+            "median_absolute_error": 0.36869680256339166,
+            "mean_signed_error": 0.4141956085404961,
+            "r_squared": 0.9738703382120645
+          }
+        },
+        "bond_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.1252592055794095,
+            "rmse": 2.3515722266431283,
+            "median_absolute_error": 0.5054184694453809,
+            "mean_signed_error": 0.4844773358920245,
+            "r_squared": 0.9887615609639538
+          }
+        },
+        "issuer_generalization": {
+          "seen": {
+            "count": 3756,
+            "mae": 1.1252592055794095,
+            "rmse": 2.3515722266431283,
+            "median_absolute_error": 0.5054184694453809,
+            "mean_signed_error": 0.4844773358920245,
+            "r_squared": 0.9887615609639538
+          }
+        }
+      },
+      "training_seconds": 1.4734377999998287,
+      "nonpositive_predictions": 0,
+      "sensitivity": {
+        "rates": {
+          "count": 100,
+          "mean_change": -0.3541708981325879,
+          "min_change": -1.1452341841878706,
+          "max_change": 0.6665816033441416,
+          "violations": 10
+        },
+        "credit": {
+          "count": 100,
+          "mean_change": -0.4320014503701618,
+          "min_change": -1.1499464984113672,
+          "max_change": 0.4679802147106571,
+          "violations": 2
+        },
+        "liquidity": {
+          "count": 100,
+          "mean_change": -0.10026590176896179,
+          "min_change": -0.3463213039690629,
+          "max_change": 0.5569388844499628,
+          "violations": 10
+        },
+        "coupon": {
+          "count": 100,
+          "mean_change": 0.47882089014359613,
+          "min_change": -0.24297684367176942,
+          "max_change": 0.9444446714647938,
+          "violations": 1
+        },
+        "maturity": {
+          "count": 100,
+          "mean_change": -0.7213606912474237,
+          "min_change": -4.595297523435889,
+          "max_change": 3.6325279949243168,
+          "violations": null
+        }
+      },
+      "batch_seconds": 0.2503287999998065,
+      "rows_per_second": 15004.266388856988,
+      "single_median_seconds": 0.0024457500001062726,
+      "single_p95_seconds": 0.002822444999810614,
+      "artifact_bytes": 1175080,
+      "feature_weights_noncausal": {
+        "numeric__coupon_rate": 0.035397421568632126,
+        "numeric__coupon_frequency": 0.013952645473182201,
+        "numeric__remaining_maturity_years": 0.04185968264937401,
+        "numeric__bond_age_years": 0.008860072121024132,
+        "numeric__zero_0": 0.00873559806495905,
+        "numeric__zero_1": 0.008033785969018936,
+        "numeric__zero_5": 0.0,
+        "numeric__zero_30": 0.0,
+        "numeric__curve_slope": 0.0,
+        "numeric__credit_bps": 0.1525428295135498,
+        "numeric__liquidity_bps": 0.0509391687810421,
+        "numeric__market_volatility": 0.0,
+        "numeric__days_since_last_trade": 0.011813374236226082,
+        "numeric__historical_trade_frequency": 0.027331192046403885,
+        "numeric__volume_face_multiple": 0.006237090565264225,
+        "numeric__bid_ask_spread_proxy_bps": 0.02415480464696884,
+        "numeric__last_price_100": 0.057206206023693085,
+        "numeric__baseline_100": 0.1723126918077469,
+        "numeric__accrued_100": 0.02949061617255211,
+        "numeric__missingindicator_days_since_last_trade": 0.04413003474473953,
+        "numeric__missingindicator_last_price_100": 0.0,
+        "categorical__sector_Banking": 0.033659178763628006,
+        "categorical__sector_Consumer goods": 0.03300631418824196,
+        "categorical__sector_Energy": 0.011594897136092186,
+        "categorical__sector_Financial services": 0.03270764276385307,
+        "categorical__sector_Infrastructure": 0.03547175973653793,
+        "categorical__sector_Manufacturing": 0.04191979765892029,
+        "categorical__sector_Real estate": 0.023624928668141365,
+        "categorical__sector_Technology": 0.03736821562051773,
+        "categorical__credit_rating_A": 0.009298833087086678,
+        "categorical__credit_rating_AA": 0.0006468584761023521,
+        "categorical__credit_rating_AAA": 0.0,
+        "categorical__credit_rating_B": 0.008025316521525383,
+        "categorical__credit_rating_BB": 0.017690064385533333,
+        "categorical__credit_rating_BBB": 0.021989058703184128,
+        "categorical__credit_rating_CCC": 0.0,
+        "categorical__market_regime_normal": 0.0
+      },
+      "relative_mae_improvement": 0.4359639670886304
+    }
+  },
+  "selected": "dcf",
+  "rationale": "Positive validation predictions and no sampled rate, spread or coupon direction violations; minimize MAE + 0.25 worst supported liquidity/regime MAE + optional 0.25 extra-validation MAE; within 2%, prefer simpler model. Sampled diagnostics do not guarantee global consistency.",
+  "trials": [
+    {
+      "name": "dcf",
+      "variant": 0,
+      "duration_seconds": 1.2000000424450263e-06,
+      "metrics": {
+        "count": 3756,
+        "mae": 1.9950129777546115,
+        "rmse": 3.1434558048596433,
+        "median_absolute_error": 1.1116101691590785,
+        "mean_signed_error": -0.9843615904521889,
+        "r_squared": 0.9799181338965319
+      },
+      "parameters": {}
+    },
+    {
+      "name": "ridge",
+      "variant": 0,
+      "duration_seconds": 0.0930289999996603,
+      "metrics": {
+        "count": 3756,
+        "mae": 1.3796987283409357,
+        "rmse": 2.607101892023244,
+        "median_absolute_error": 0.7083107488633544,
+        "mean_signed_error": 0.5005352553379122,
+        "r_squared": 0.9861864482483931
+      },
+      "parameters": {
+        "alpha": 1.0,
+        "copy_X": true,
+        "fit_intercept": true,
+        "max_iter": null,
+        "positive": false,
+        "random_state": null,
+        "solver": "auto",
+        "tol": 0.0001
+      }
+    },
+    {
+      "name": "ridge",
+      "variant": 1,
+      "duration_seconds": 0.0745748000003914,
+      "metrics": {
+        "count": 3756,
+        "mae": 1.374980938164274,
+        "rmse": 2.602998162354281,
+        "median_absolute_error": 0.7056415869778547,
+        "mean_signed_error": 0.5000673035625931,
+        "r_squared": 0.9862299006872499
+      },
+      "parameters": {
+        "alpha": 10.0,
+        "copy_X": true,
+        "fit_intercept": true,
+        "max_iter": null,
+        "positive": false,
+        "random_state": null,
+        "solver": "auto",
+        "tol": 0.0001
+      }
+    },
+    {
+      "name": "forest",
+      "variant": 0,
+      "duration_seconds": 13.25869049999983,
+      "metrics": {
+        "count": 3756,
+        "mae": 1.1164939226888313,
+        "rmse": 2.642899805701969,
+        "median_absolute_error": 0.40929628715255006,
+        "mean_signed_error": 0.7139802543621795,
+        "r_squared": 0.9858044982524189
+      },
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": 10,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 120,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "name": "forest",
+      "variant": 1,
+      "duration_seconds": 17.699499000000287,
+      "metrics": {
+        "count": 3756,
+        "mae": 1.0972465686976924,
+        "rmse": 2.621690596250918,
+        "median_absolute_error": 0.3885808781255662,
+        "mean_signed_error": 0.6528002081698839,
+        "r_squared": 0.9860314212010386
+      },
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "criterion": "squared_error",
+        "max_depth": 16,
+        "max_features": 1.0,
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 120,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "name": "xgboost",
+      "variant": 0,
+      "duration_seconds": 2.1314526000001024,
+      "metrics": {
+        "count": 3756,
+        "mae": 1.1537646619315909,
+        "rmse": 2.4377035987270417,
+        "median_absolute_error": 0.5213726401189902,
+        "mean_signed_error": 0.5365557477345851,
+        "r_squared": 0.9879232202369976
+      },
+      "parameters": {
+        "objective": "reg:squarederror",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 1,
+        "device": "cpu",
+        "early_stopping_rounds": 30,
+        "enable_categorical": false,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 3,
+        "max_leaves": null,
+        "min_child_weight": 5,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 400,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": 10,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": 1,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      }
+    },
+    {
+      "name": "xgboost",
+      "variant": 1,
+      "duration_seconds": 0.7966428999998243,
+      "metrics": {
+        "count": 3756,
+        "mae": 1.1315610840199208,
+        "rmse": 2.5008846506084588,
+        "median_absolute_error": 0.4951993635339704,
+        "mean_signed_error": 0.423749525044405,
+        "r_squared": 0.9872890891848352
+      },
+      "parameters": {
+        "objective": "reg:squarederror",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 1,
+        "device": "cpu",
+        "early_stopping_rounds": 30,
+        "enable_categorical": false,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 5,
+        "max_leaves": null,
+        "min_child_weight": 5,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 400,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": 10,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": 1,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      }
+    },
+    {
+      "name": "hybrid",
+      "variant": 0,
+      "duration_seconds": 0.766085799999928,
+      "metrics": {
+        "count": 3756,
+        "mae": 1.1490461835121681,
+        "rmse": 2.3760708480074846,
+        "median_absolute_error": 0.5135844975853061,
+        "mean_signed_error": 0.5514411874308534,
+        "r_squared": 0.9885261776483693
+      },
+      "parameters": {
+        "objective": "reg:squarederror",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 1,
+        "device": "cpu",
+        "early_stopping_rounds": 30,
+        "enable_categorical": false,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 3,
+        "max_leaves": null,
+        "min_child_weight": 5,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 400,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": 10,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": 1,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      }
+    },
+    {
+      "name": "hybrid",
+      "variant": 1,
+      "duration_seconds": 0.7073519999999007,
+      "metrics": {
+        "count": 3756,
+        "mae": 1.1252592055794095,
+        "rmse": 2.3515722266431283,
+        "median_absolute_error": 0.5054184694453809,
+        "mean_signed_error": 0.4844773358920245,
+        "r_squared": 0.9887615609639538
+      },
+      "parameters": {
+        "objective": "reg:squarederror",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 1,
+        "device": "cpu",
+        "early_stopping_rounds": 30,
+        "enable_categorical": false,
+        "eval_metric": null,
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": 128,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 5,
+        "max_leaves": null,
+        "min_child_weight": 5,
+        "missing": null,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 400,
+        "n_jobs": 1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": 10,
+        "sampling_method": null,
+        "scale_pos_weight": null,
+        "subsample": 1,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      }
+    }
+  ],
+  "metadata": {
+    "model_version": "bondlens-phase3-v1",
+    "target": "clean price per 100 face",
+    "currency": "USD",
+    "day_count": "ACT/365F",
+    "seed": 42,
+    "device": "cpu",
+    "dataset_fingerprint": "6365cd6f9b2da0e23627122d4dccef541de2069f085774f30f60db8b56997f3c",
+    "feature_order": [
+      "coupon_rate",
+      "coupon_frequency",
+      "remaining_maturity_years",
+      "bond_age_years",
+      "zero_0",
+      "zero_1",
+      "zero_5",
+      "zero_30",
+      "curve_slope",
+      "credit_bps",
+      "liquidity_bps",
+      "market_volatility",
+      "days_since_last_trade",
+      "historical_trade_frequency",
+      "volume_face_multiple",
+      "bid_ask_spread_proxy_bps",
+      "last_price_100",
+      "baseline_100",
+      "accrued_100",
+      "sector",
+      "credit_rating",
+      "market_regime"
+    ],
+    "training_start": "2022-01-03",
+    "training_end": "2023-03-06",
+    "versions": {
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.7.2",
+      "xgboost": "3.2.0",
+      "joblib": "1.4.2"
+    },
+    "environment": {
+      "python": "3.11.9",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel"
+    },
+    "inference_batch_size": 3756
+  },
+  "training_pipeline_seconds": 40.90259180000021,
+  "total_seconds_including_reports": 43.09438960000034
+}

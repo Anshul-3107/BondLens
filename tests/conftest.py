@@ -1,4 +1,5 @@
 """Fitting tests require an explicit owner opt-in."""
+
 import pytest
 
 

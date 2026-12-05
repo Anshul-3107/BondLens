@@ -1,0 +1,8 @@
+* text=auto
+# Frozen source hashes were calibrated using LF bytes. Enforce these on every OS.
+src/pricing/engine.py text eol=lf
+src/data/simulation.py text eol=lf
+src/data/features.py text eol=lf
+src/ml/models.py text eol=lf
+src/uncertainty/conformal.py text eol=lf
+src/uncertainty/ood.py text eol=lf

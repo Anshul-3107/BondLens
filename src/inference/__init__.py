@@ -1,4 +1,5 @@
 """Online and batch inference service for BondLens."""
+
 from src.inference.schemas import (
     BatchValuationRequest,
     BatchValuationResponse,

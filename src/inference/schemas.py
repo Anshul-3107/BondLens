@@ -1,4 +1,5 @@
 """Strict Pydantic v2 schemas for BondLens online and batch inference."""
+
 from datetime import date, datetime
 from math import isfinite
 from typing import Annotated, Literal
@@ -6,7 +7,11 @@ from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, model_valida
 
 
 def _strict_float(value: object) -> float:
-    if isinstance(value, bool) or not isinstance(value, (int, float)) or not isfinite(value):
+    try:
+        finite = isinstance(value, (int, float)) and isfinite(value)
+    except OverflowError:
+        finite = False
+    if isinstance(value, bool) or not finite:
         raise ValueError("Value must be a finite number")
     return float(value)
 
@@ -39,8 +44,8 @@ def _strict_positive_int(value: object) -> int:
 
 
 def _strict_nonempty_str(value: object) -> str:
-    if not isinstance(value, str) or not value.strip():
-        raise ValueError("Value must be a non-empty string")
+    if not isinstance(value, str) or not value.strip() or len(value) > 256:
+        raise ValueError("Value must be a non-empty string of at most 256 characters")
     return value.strip()
 
 
@@ -53,7 +58,7 @@ def _strict_str(value: object) -> str:
 def _strict_iso_date(value: object) -> date:
     if type(value) is date:
         return value
-    if isinstance(value, str) and not isinstance(value, datetime):
+    if isinstance(value, str) and len(value) == 10 and value[4] == "-" and value[7] == "-":
         return date.fromisoformat(value)
     raise ValueError("Value must be an ISO YYYY-MM-DD date")
 

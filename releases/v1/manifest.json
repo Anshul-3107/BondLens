@@ -1,0 +1,28 @@
+{
+  "release": "v1",
+  "trust": "Only load owner-produced local artifacts",
+  "compatibility": {
+    "status": "ok",
+    "model_version": "bondlens-phase3-v1",
+    "point_model": "dcf",
+    "uncertainty_schema_version": 1,
+    "active_method": "standard",
+    "calibration_n": 3577,
+    "coverage_levels": [
+      0.8,
+      0.9,
+      0.95,
+      0.99
+    ],
+    "ood_enabled": true,
+    "ood_threshold": 0.5224562728439541,
+    "point_fingerprint": "1f99ce4713ed3377975f453ff891a7c534782effe8357a7f34d4d504520e6904",
+    "runtime_fingerprint": "3e64f113fed4617fa12361e187487241d0800f7dcf451ada60557487340b0f66"
+  },
+  "files": {
+    "point/metadata.json": "5ba10ef2bf476ab336a7622284ca894cc9176f181b4c8f9fac300ff8f7d573b3",
+    "point/model.joblib": "1a6dad57bbc567ef262f3dae07f73cfbbec06d2f2530ac8e74265e7772e9e566",
+    "uncertainty/metadata.json": "e41c38529bba2e4a0ff4c1d27e5dc90f82a2151a22c870123ffc4f5e4723072a",
+    "uncertainty/ood.joblib": "f2fb80e4f02696a797d821582e26f6ae680fcd4e3dfcfc7770d062111f340058"
+  }
+}

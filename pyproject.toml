@@ -5,9 +5,20 @@ requires-python = ">=3.11,<3.12"
 dependencies = ["numpy==2.2.6", "pandas==2.2.3", "scipy==1.15.3", "scikit-learn==1.7.2", "xgboost==3.2.0", "joblib==1.4.2", "matplotlib==3.10.8", "fastapi==0.165.1", "uvicorn==0.55.0", "pydantic==2.14.4", "streamlit==1.68.0"]
 
 [project.optional-dependencies]
-dev = ["pytest==9.2.0", "hypothesis==6.170.28", "httpx==0.29.0"]
+dev = ["pytest==9.2.0", "hypothesis==6.170.28", "httpx==0.29.0", "ruff==0.17.6", "pip-audit==2.10.1"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q --strict-config --strict-markers"
 markers = ["training: requires owner-executed model fitting"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]
+
+[tool.ruff.format]
+# These byte-identical sources are fingerprinted by existing calibrated artifacts.
+exclude = ["src/pricing/engine.py", "src/data/simulation.py", "src/data/features.py", "src/ml/models.py", "src/uncertainty/conformal.py", "src/uncertainty/ood.py"]

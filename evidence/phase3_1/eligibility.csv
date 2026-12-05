@@ -1,0 +1,6 @@
+model,mae,rmse,worst_liquidity_mae,worst_regime_mae,extra_validation_mae,composite_score,nonpositive,rates,credit,liquidity,coupon,maximum_violation,eligible,rejection
+dcf,1.9950129777546115,3.1434558048596433,3.54272393193535,4.230097492922031,,3.0525373509851192,0,0,0,0,0,0.0,True,none
+ridge,1.374980938164274,2.602998162354281,1.8497386617355323,4.559356696775666,,2.5148201123581906,0,0,0,23,0,0.04039446411643155,False,liquidity direction violations=23
+forest,1.0972465686976924,2.621690596250918,1.7961309449970622,5.2999313499501595,,2.4222294061852323,0,10,8,49,12,0.2147253123991817,False,rates direction violations=10; credit direction violations=8; liquidity direction violations=49; coupon direction violations=12
+xgboost,1.1315610840199208,2.5008846506084588,1.6801152271035529,4.917573205604778,,2.360954385421115,0,29,5,40,2,0.39575958251953125,False,rates direction violations=29; credit direction violations=5; liquidity direction violations=40; coupon direction violations=2
+hybrid,1.1252592055794095,2.3515722266431283,1.597404114034397,4.607123737859397,,2.277040140044259,0,10,2,10,1,0.6665816033441416,False,rates direction violations=10; credit direction violations=2; liquidity direction violations=10; coupon direction violations=1

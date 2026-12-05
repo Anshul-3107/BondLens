@@ -1,0 +1,28 @@
+{
+  "bond_id": "demo-B0",
+  "issuer_id": "demo-I0",
+  "instrument_type": "fixed_bullet",
+  "currency": "USD",
+  "sector": "Banking",
+  "credit_rating": "BBB",
+  "face_value": 1000.0,
+  "coupon_rate": 0.05,
+  "coupon_frequency": 2,
+  "issue_date": "2020-01-31",
+  "maturity_date": "2030-01-31",
+  "valuation_date": "2023-04-03",
+  "curve_zero_rates": [
+    0.025,
+    0.027,
+    0.031,
+    0.034
+  ],
+  "benchmark_credit_spread_bps": 10.0,
+  "historical_trading_volume": 150000.0,
+  "historical_trade_frequency": 0.044444444444444446,
+  "days_since_last_trade": 14,
+  "last_observed_price": 995.0,
+  "bid_ask_spread_proxy_bps": 20.0,
+  "market_volatility": 0.01,
+  "market_regime": "normal"
+}

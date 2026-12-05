@@ -1,4 +1,5 @@
 """Read split metadata without exposing held-out labels to Phase 3 consumers."""
+
 import json
 from pathlib import Path
 import pandas as pd
@@ -12,7 +13,13 @@ def load_development(path: Path) -> tuple[list[dict], list[dict], dict]:
     with path.open(encoding="utf-8") as stream:
         for line in stream:
             row = json.loads(line)
-            public_rows.append({key:value for key,value in row.items() if key not in ("observed_transaction_price", "transaction_volume", "baseline_price")})
+            public_rows.append(
+                {
+                    key: value
+                    for key, value in row.items()
+                    if key not in ("observed_transaction_price", "transaction_volume", "baseline_price")
+                }
+            )
             dates.add(row["valuation_date"])
             count += 1
     stub = [{"valuation_date": day} for day in sorted(dates)]
@@ -34,17 +41,34 @@ def load_development(path: Path) -> tuple[list[dict], list[dict], dict]:
     validate_panel(training + validation)
     manifest = {name: dict(rows=counts[name], start=min(days), end=max(days)) for name, days in allowed.items()}
     from src.data.simulation import validate_features
+
     for row in public_rows:
         validate_features(row)
-    return training, validation, dict(total_rows=count, splits=manifest, public_feature_audit=audit_rows(public_rows), held_out_labels="excluded from audit statistics and model inputs")
+    return (
+        training,
+        validation,
+        dict(
+            total_rows=count,
+            splits=manifest,
+            public_feature_audit=audit_rows(public_rows),
+            held_out_labels="excluded from audit statistics and model inputs",
+        ),
+    )
 
 
 def audit_rows(rows: list[dict]) -> dict:
     frame = pd.DataFrame(rows)
     # Only development rows reach this function.
-    return dict(rows=len(rows), bonds=frame.bond_id.nunique(), issuers=frame.issuer_id.nunique(),
-                start=frame.valuation_date.min(), end=frame.valuation_date.max(),
-                missing_percent=(frame.isna().mean()*100).to_dict(),
-                numeric=frame.select_dtypes(include="number").describe().to_dict(),
-                categorical={name:frame[name].value_counts(dropna=False).to_dict() for name in
-                             ("credit_rating", "sector", "liquidity_category", "market_regime")})
+    return dict(
+        rows=len(rows),
+        bonds=frame.bond_id.nunique(),
+        issuers=frame.issuer_id.nunique(),
+        start=frame.valuation_date.min(),
+        end=frame.valuation_date.max(),
+        missing_percent=(frame.isna().mean() * 100).to_dict(),
+        numeric=frame.select_dtypes(include="number").describe().to_dict(),
+        categorical={
+            name: frame[name].value_counts(dropna=False).to_dict()
+            for name in ("credit_rating", "sector", "liquidity_category", "market_regime")
+        },
+    )

@@ -1,0 +1,4715 @@
+{
+  "purpose": "Supplementary validation diagnostic; frozen selection unchanged",
+  "results": {
+    "dcf": {
+      "sample": [
+        {
+          "bond_id": "main-B224",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.7753424657534245
+        },
+        {
+          "bond_id": "main-B150",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B357",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BBB",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 11.838356164383562
+        },
+        {
+          "bond_id": "main-B537",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B278",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B734",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.876712328767123
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.756164383561644
+        },
+        {
+          "bond_id": "main-B550",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B972",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.726027397260275
+        },
+        {
+          "bond_id": "main-B700",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.854794520547945
+        },
+        {
+          "bond_id": "main-B11",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B619",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.835616438356165
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B668",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.758904109589041
+        },
+        {
+          "bond_id": "main-B782",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B730",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 10.742465753424657
+        },
+        {
+          "bond_id": "main-B669",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7753424657534245
+        },
+        {
+          "bond_id": "main-B885",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B703",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B802",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B137",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.761643835616438
+        },
+        {
+          "bond_id": "main-B379",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.895890410958904
+        },
+        {
+          "bond_id": "main-B135",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.8931506849315065
+        },
+        {
+          "bond_id": "main-B911",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B120",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.8
+        },
+        {
+          "bond_id": "main-B967",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.7972602739726025
+        },
+        {
+          "bond_id": "main-B253",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B745",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.7753424657534245
+        },
+        {
+          "bond_id": "main-B464",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 9.742465753424657
+        },
+        {
+          "bond_id": "main-B381",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B649",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B699",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B3",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.857534246575343
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B266",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B764",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.778082191780822
+        },
+        {
+          "bond_id": "main-B477",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.8328767123287673
+        },
+        {
+          "bond_id": "main-B627",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B963",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 10.8
+        },
+        {
+          "bond_id": "main-B561",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.835616438356165
+        },
+        {
+          "bond_id": "main-B995",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B514",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B100",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B441",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B984",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B81",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B327",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B192",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B71",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B24",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 3.717808219178082
+        },
+        {
+          "bond_id": "main-B229",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B681",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.745205479452055
+        },
+        {
+          "bond_id": "main-B136",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B41",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B351",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B373",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.7972602739726025
+        },
+        {
+          "bond_id": "main-B908",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B342",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B987",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.898630136986302
+        },
+        {
+          "bond_id": "main-B847",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B264",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B94",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.778082191780822
+        },
+        {
+          "bond_id": "main-B370",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.819178082191781
+        },
+        {
+          "bond_id": "main-B10",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B9",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.7945205479452055
+        },
+        {
+          "bond_id": "main-B822",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B350",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.756164383561644
+        },
+        {
+          "bond_id": "main-B399",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B365",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 10.857534246575343
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B919",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B952",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B929",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.87945205479452
+        },
+        {
+          "bond_id": "main-B425",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B943",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.780821917808218
+        },
+        {
+          "bond_id": "main-B881",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B704",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B389",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B863",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 13.783561643835617
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B626",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B713",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.816438356164384
+        },
+        {
+          "bond_id": "main-B769",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B475",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B107",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B644",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.876712328767123
+        },
+        {
+          "bond_id": "main-B142",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B909",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B722",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.821917808219178
+        },
+        {
+          "bond_id": "main-B134",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B592",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B190",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B506",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        }
+      ],
+      "shocks": {
+        "rates": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.05904864799193518
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.5882148439469564
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -5.662298536599363
+          }
+        },
+        "credit": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.05904864799193376
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.5882148439469569
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -5.662298536599361
+          }
+        },
+        "liquidity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.01771991206171158
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.17699414760924845
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -1.749645856150439
+          }
+        },
+        "coupon": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 0.0604614303959724
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 0.60461430395968
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 6.046143039596783
+          }
+        },
+        "maturity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -1.0267671019616178
+          },
+          "2": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -1.9874751234461792
+          }
+        }
+      }
+    },
+    "ridge": {
+      "sample": [
+        {
+          "bond_id": "main-B224",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.7753424657534245
+        },
+        {
+          "bond_id": "main-B150",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B357",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BBB",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 11.838356164383562
+        },
+        {
+          "bond_id": "main-B537",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B278",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B734",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.876712328767123
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.756164383561644
+        },
+        {
+          "bond_id": "main-B550",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B972",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.726027397260275
+        },
+        {
+          "bond_id": "main-B700",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.854794520547945
+        },
+        {
+          "bond_id": "main-B11",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B619",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.835616438356165
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B668",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.758904109589041
+        },
+        {
+          "bond_id": "main-B782",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B730",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 10.742465753424657
+        },
+        {
+          "bond_id": "main-B669",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7753424657534245
+        },
+        {
+          "bond_id": "main-B885",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B703",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B802",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B137",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.761643835616438
+        },
+        {
+          "bond_id": "main-B379",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.895890410958904
+        },
+        {
+          "bond_id": "main-B135",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.8931506849315065
+        },
+        {
+          "bond_id": "main-B911",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B120",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.8
+        },
+        {
+          "bond_id": "main-B967",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.7972602739726025
+        },
+        {
+          "bond_id": "main-B253",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B745",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.7753424657534245
+        },
+        {
+          "bond_id": "main-B464",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 9.742465753424657
+        },
+        {
+          "bond_id": "main-B381",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B649",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B699",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B3",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.857534246575343
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B266",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B764",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.778082191780822
+        },
+        {
+          "bond_id": "main-B477",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.8328767123287673
+        },
+        {
+          "bond_id": "main-B627",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B963",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 10.8
+        },
+        {
+          "bond_id": "main-B561",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.835616438356165
+        },
+        {
+          "bond_id": "main-B995",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B514",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B100",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B441",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B984",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B81",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B327",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B192",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B71",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B24",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 3.717808219178082
+        },
+        {
+          "bond_id": "main-B229",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B681",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.745205479452055
+        },
+        {
+          "bond_id": "main-B136",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B41",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B351",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B373",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.7972602739726025
+        },
+        {
+          "bond_id": "main-B908",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B342",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B987",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.898630136986302
+        },
+        {
+          "bond_id": "main-B847",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B264",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B94",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.778082191780822
+        },
+        {
+          "bond_id": "main-B370",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.819178082191781
+        },
+        {
+          "bond_id": "main-B10",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B9",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.7945205479452055
+        },
+        {
+          "bond_id": "main-B822",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B350",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.756164383561644
+        },
+        {
+          "bond_id": "main-B399",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B365",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 10.857534246575343
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B919",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B952",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B929",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.87945205479452
+        },
+        {
+          "bond_id": "main-B425",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B943",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.780821917808218
+        },
+        {
+          "bond_id": "main-B881",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B704",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B389",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B863",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 13.783561643835617
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B626",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B713",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.816438356164384
+        },
+        {
+          "bond_id": "main-B769",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B475",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B107",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B644",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.876712328767123
+        },
+        {
+          "bond_id": "main-B142",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B909",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B722",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.821917808219178
+        },
+        {
+          "bond_id": "main-B134",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B592",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B190",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B506",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        }
+      ],
+      "shocks": {
+        "rates": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.04996299826587936
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.4978470934262431
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -4.805922150316861
+          }
+        },
+        "credit": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.044530315543099164
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -0.4435202661984568
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": -4.2626538780390035
+          }
+        },
+        "liquidity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 18,
+            "max_adverse": 0.0037571744160800336,
+            "mean_change": -0.006136301480852211
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 18,
+            "max_adverse": 0.037581674517795705,
+            "mean_change": -0.061202142127718843
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 18,
+            "max_adverse": 0.3768079813497138,
+            "mean_change": -0.5960924420295131
+          }
+        },
+        "coupon": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 0.04834451854428842
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 0.4834451854428533
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 4.834451854428512
+          }
+        },
+        "maturity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -0.6707346825222195
+          },
+          "2": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -1.2895527074204762
+          }
+        }
+      }
+    },
+    "forest": {
+      "sample": [
+        {
+          "bond_id": "main-B224",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.7753424657534245
+        },
+        {
+          "bond_id": "main-B150",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B357",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BBB",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 11.838356164383562
+        },
+        {
+          "bond_id": "main-B537",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B278",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B734",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.876712328767123
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.756164383561644
+        },
+        {
+          "bond_id": "main-B550",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B972",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.726027397260275
+        },
+        {
+          "bond_id": "main-B700",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.854794520547945
+        },
+        {
+          "bond_id": "main-B11",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B619",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.835616438356165
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B668",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.758904109589041
+        },
+        {
+          "bond_id": "main-B782",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B730",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 10.742465753424657
+        },
+        {
+          "bond_id": "main-B669",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7753424657534245
+        },
+        {
+          "bond_id": "main-B885",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B703",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B802",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B137",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.761643835616438
+        },
+        {
+          "bond_id": "main-B379",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.895890410958904
+        },
+        {
+          "bond_id": "main-B135",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.8931506849315065
+        },
+        {
+          "bond_id": "main-B911",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B120",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.8
+        },
+        {
+          "bond_id": "main-B967",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.7972602739726025
+        },
+        {
+          "bond_id": "main-B253",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B745",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.7753424657534245
+        },
+        {
+          "bond_id": "main-B464",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 9.742465753424657
+        },
+        {
+          "bond_id": "main-B381",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B649",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B699",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B3",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.857534246575343
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B266",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B764",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.778082191780822
+        },
+        {
+          "bond_id": "main-B477",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.8328767123287673
+        },
+        {
+          "bond_id": "main-B627",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B963",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 10.8
+        },
+        {
+          "bond_id": "main-B561",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.835616438356165
+        },
+        {
+          "bond_id": "main-B995",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B514",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B100",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B441",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B984",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B81",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B327",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B192",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B71",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B24",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 3.717808219178082
+        },
+        {
+          "bond_id": "main-B229",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B681",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.745205479452055
+        },
+        {
+          "bond_id": "main-B136",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B41",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B351",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B373",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.7972602739726025
+        },
+        {
+          "bond_id": "main-B908",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B342",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B987",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.898630136986302
+        },
+        {
+          "bond_id": "main-B847",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B264",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B94",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.778082191780822
+        },
+        {
+          "bond_id": "main-B370",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.819178082191781
+        },
+        {
+          "bond_id": "main-B10",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B9",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.7945205479452055
+        },
+        {
+          "bond_id": "main-B822",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B350",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.756164383561644
+        },
+        {
+          "bond_id": "main-B399",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B365",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 10.857534246575343
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B919",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B952",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B929",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.87945205479452
+        },
+        {
+          "bond_id": "main-B425",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B943",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.780821917808218
+        },
+        {
+          "bond_id": "main-B881",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B704",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B389",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B863",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 13.783561643835617
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B626",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B713",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.816438356164384
+        },
+        {
+          "bond_id": "main-B769",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B475",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B107",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B644",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.876712328767123
+        },
+        {
+          "bond_id": "main-B142",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B909",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B722",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.821917808219178
+        },
+        {
+          "bond_id": "main-B134",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B592",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B190",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B506",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        }
+      ],
+      "shocks": {
+        "rates": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 18,
+            "max_adverse": 0.07592533045345817,
+            "mean_change": -0.024860225462696804
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 17,
+            "max_adverse": 0.2870009961713009,
+            "mean_change": -0.22196165557760714
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 4,
+            "max_adverse": 0.3654302915012977,
+            "mean_change": -1.357768972141971
+          }
+        },
+        "credit": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 12,
+            "max_adverse": 0.018277244228130485,
+            "mean_change": -0.022250666590319882
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 13,
+            "max_adverse": 0.22398904487415905,
+            "mean_change": -0.20897275809633592
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 4,
+            "max_adverse": 0.3062176132298333,
+            "mean_change": -1.390271132990847
+          }
+        },
+        "liquidity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 32,
+            "max_adverse": 0.10641555440284378,
+            "mean_change": -0.002035031684248452
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 33,
+            "max_adverse": 0.17104138304399186,
+            "mean_change": -0.05403689649586987
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 28,
+            "max_adverse": 0.7061251013161893,
+            "mean_change": -0.35988948204607374
+          }
+        },
+        "coupon": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 17,
+            "max_adverse": 0.07276011136899285,
+            "mean_change": 0.016625893940332048
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 14,
+            "max_adverse": 0.11144331233812466,
+            "mean_change": 0.19973363962521204
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 2,
+            "max_adverse": 0.29125371767484864,
+            "mean_change": 1.7242492767302162
+          }
+        },
+        "maturity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -0.057560432808232136
+          },
+          "2": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -0.26052000752354515
+          }
+        }
+      }
+    },
+    "xgboost": {
+      "sample": [
+        {
+          "bond_id": "main-B224",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.7753424657534245
+        },
+        {
+          "bond_id": "main-B150",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B357",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BBB",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 11.838356164383562
+        },
+        {
+          "bond_id": "main-B537",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B278",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B734",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.876712328767123
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.756164383561644
+        },
+        {
+          "bond_id": "main-B550",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B972",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.726027397260275
+        },
+        {
+          "bond_id": "main-B700",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.854794520547945
+        },
+        {
+          "bond_id": "main-B11",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B619",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.835616438356165
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B668",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.758904109589041
+        },
+        {
+          "bond_id": "main-B782",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B730",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 10.742465753424657
+        },
+        {
+          "bond_id": "main-B669",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7753424657534245
+        },
+        {
+          "bond_id": "main-B885",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B703",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B802",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B137",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.761643835616438
+        },
+        {
+          "bond_id": "main-B379",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.895890410958904
+        },
+        {
+          "bond_id": "main-B135",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.8931506849315065
+        },
+        {
+          "bond_id": "main-B911",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B120",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.8
+        },
+        {
+          "bond_id": "main-B967",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.7972602739726025
+        },
+        {
+          "bond_id": "main-B253",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B745",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.7753424657534245
+        },
+        {
+          "bond_id": "main-B464",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 9.742465753424657
+        },
+        {
+          "bond_id": "main-B381",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B649",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B699",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B3",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.857534246575343
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B266",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B764",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.778082191780822
+        },
+        {
+          "bond_id": "main-B477",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.8328767123287673
+        },
+        {
+          "bond_id": "main-B627",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B963",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 10.8
+        },
+        {
+          "bond_id": "main-B561",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.835616438356165
+        },
+        {
+          "bond_id": "main-B995",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B514",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B100",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B441",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B984",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B81",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B327",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B192",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B71",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B24",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 3.717808219178082
+        },
+        {
+          "bond_id": "main-B229",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B681",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.745205479452055
+        },
+        {
+          "bond_id": "main-B136",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B41",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B351",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B373",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.7972602739726025
+        },
+        {
+          "bond_id": "main-B908",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B342",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B987",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.898630136986302
+        },
+        {
+          "bond_id": "main-B847",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B264",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B94",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.778082191780822
+        },
+        {
+          "bond_id": "main-B370",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.819178082191781
+        },
+        {
+          "bond_id": "main-B10",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B9",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.7945205479452055
+        },
+        {
+          "bond_id": "main-B822",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B350",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.756164383561644
+        },
+        {
+          "bond_id": "main-B399",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B365",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 10.857534246575343
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B919",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B952",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B929",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.87945205479452
+        },
+        {
+          "bond_id": "main-B425",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B943",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.780821917808218
+        },
+        {
+          "bond_id": "main-B881",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B704",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B389",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B863",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 13.783561643835617
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B626",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B713",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.816438356164384
+        },
+        {
+          "bond_id": "main-B769",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B475",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B107",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B644",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.876712328767123
+        },
+        {
+          "bond_id": "main-B142",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B909",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B722",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.821917808219178
+        },
+        {
+          "bond_id": "main-B134",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B592",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B190",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B506",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        }
+      ],
+      "shocks": {
+        "rates": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 22,
+            "max_adverse": 0.5210723876953125,
+            "mean_change": -0.002953224182128906
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 7,
+            "max_adverse": 0.4319000244140625,
+            "mean_change": -0.32704002380371094
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 2,
+            "max_adverse": 0.1403656005859375,
+            "mean_change": -2.357431983947754
+          }
+        },
+        "credit": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 2,
+            "max_adverse": 0.31658935546875,
+            "mean_change": -0.0061962890625
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 3,
+            "max_adverse": 0.31658935546875,
+            "mean_change": -0.17163917541503906
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 1,
+            "max_adverse": 0.22185516357421875,
+            "mean_change": -2.346405715942383
+          }
+        },
+        "liquidity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 5,
+            "max_adverse": 0.0410614013671875,
+            "mean_change": 0.000116729736328125
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 37,
+            "max_adverse": 0.3420372009277344,
+            "mean_change": -0.03314266204833984
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 21,
+            "max_adverse": 0.5035171508789062,
+            "mean_change": -0.35601558685302737
+          }
+        },
+        "coupon": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 0.03628257751464844
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 0.26614673614501955
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 2.2516069412231445
+          }
+        },
+        "maturity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -0.04403598785400391
+          },
+          "2": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -0.4206411361694336
+          }
+        }
+      }
+    },
+    "hybrid": {
+      "sample": [
+        {
+          "bond_id": "main-B224",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.7753424657534245
+        },
+        {
+          "bond_id": "main-B150",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B357",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BBB",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 11.838356164383562
+        },
+        {
+          "bond_id": "main-B537",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B278",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B734",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.876712328767123
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.756164383561644
+        },
+        {
+          "bond_id": "main-B550",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B972",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.726027397260275
+        },
+        {
+          "bond_id": "main-B700",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.854794520547945
+        },
+        {
+          "bond_id": "main-B11",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B619",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.835616438356165
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B668",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.758904109589041
+        },
+        {
+          "bond_id": "main-B782",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.8931506849315065
+        },
+        {
+          "bond_id": "main-B730",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 10.742465753424657
+        },
+        {
+          "bond_id": "main-B669",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7753424657534245
+        },
+        {
+          "bond_id": "main-B885",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B703",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B802",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B137",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.761643835616438
+        },
+        {
+          "bond_id": "main-B379",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 12.895890410958904
+        },
+        {
+          "bond_id": "main-B135",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.8931506849315065
+        },
+        {
+          "bond_id": "main-B911",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B120",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.8
+        },
+        {
+          "bond_id": "main-B967",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.7972602739726025
+        },
+        {
+          "bond_id": "main-B253",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B745",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.7753424657534245
+        },
+        {
+          "bond_id": "main-B464",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 9.742465753424657
+        },
+        {
+          "bond_id": "main-B381",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B649",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B699",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B3",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.857534246575343
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B266",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B764",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.778082191780822
+        },
+        {
+          "bond_id": "main-B477",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.8328767123287673
+        },
+        {
+          "bond_id": "main-B627",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 7.758904109589041
+        },
+        {
+          "bond_id": "main-B963",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 10.8
+        },
+        {
+          "bond_id": "main-B561",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.835616438356165
+        },
+        {
+          "bond_id": "main-B995",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B514",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.832876712328767
+        },
+        {
+          "bond_id": "main-B100",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B766",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "BBB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B441",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B984",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B306",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.813698630136987
+        },
+        {
+          "bond_id": "main-B81",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B327",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B192",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B71",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B24",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 3.717808219178082
+        },
+        {
+          "bond_id": "main-B229",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B681",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "stress",
+          "maturity": 13.745205479452055
+        },
+        {
+          "bond_id": "main-B136",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B41",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B351",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B373",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 5.7972602739726025
+        },
+        {
+          "bond_id": "main-B908",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 6.739726027397261
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.778082191780822
+        },
+        {
+          "bond_id": "main-B342",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 5.739726027397261
+        },
+        {
+          "bond_id": "main-B987",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "BB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.898630136986302
+        },
+        {
+          "bond_id": "main-B847",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 2.7945205479452055
+        },
+        {
+          "bond_id": "main-B264",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B94",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7945205479452055
+        },
+        {
+          "bond_id": "main-B785",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.778082191780822
+        },
+        {
+          "bond_id": "main-B370",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 4.852054794520548
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.819178082191781
+        },
+        {
+          "bond_id": "main-B10",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B9",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.7945205479452055
+        },
+        {
+          "bond_id": "main-B822",
+          "valuation_date": "2023-05-15",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "stress",
+          "maturity": 6.720547945205479
+        },
+        {
+          "bond_id": "main-B350",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.756164383561644
+        },
+        {
+          "bond_id": "main-B399",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 1.7753424657534247
+        },
+        {
+          "bond_id": "main-B365",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 10.857534246575343
+        },
+        {
+          "bond_id": "main-B708",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "CCC",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B878",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 11.742465753424657
+        },
+        {
+          "bond_id": "main-B919",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.854794520547945
+        },
+        {
+          "bond_id": "main-B952",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        },
+        {
+          "bond_id": "main-B929",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.87945205479452
+        },
+        {
+          "bond_id": "main-B425",
+          "valuation_date": "2023-05-08",
+          "credit_rating": "CCC",
+          "liquidity_category": "high",
+          "market_regime": "stress",
+          "maturity": 7.739726027397261
+        },
+        {
+          "bond_id": "main-B943",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.780821917808218
+        },
+        {
+          "bond_id": "main-B881",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B704",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "B",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B389",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "AAA",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 12.838356164383562
+        },
+        {
+          "bond_id": "main-B863",
+          "valuation_date": "2023-04-24",
+          "credit_rating": "AA",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 13.783561643835617
+        },
+        {
+          "bond_id": "main-B934",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 6.873972602739726
+        },
+        {
+          "bond_id": "main-B626",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.895890410958904
+        },
+        {
+          "bond_id": "main-B713",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "BBB",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 7.816438356164384
+        },
+        {
+          "bond_id": "main-B769",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.841095890410958
+        },
+        {
+          "bond_id": "main-B475",
+          "valuation_date": "2023-04-17",
+          "credit_rating": "BB",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 7.7972602739726025
+        },
+        {
+          "bond_id": "main-B107",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "A",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 3.871232876712329
+        },
+        {
+          "bond_id": "main-B644",
+          "valuation_date": "2023-03-20",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.876712328767123
+        },
+        {
+          "bond_id": "main-B142",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 8.816438356164383
+        },
+        {
+          "bond_id": "main-B909",
+          "valuation_date": "2023-04-03",
+          "credit_rating": "B",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 9.838356164383562
+        },
+        {
+          "bond_id": "main-B722",
+          "valuation_date": "2023-04-10",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 13.821917808219178
+        },
+        {
+          "bond_id": "main-B134",
+          "valuation_date": "2023-05-01",
+          "credit_rating": "A",
+          "liquidity_category": "moderate",
+          "market_regime": "normal",
+          "maturity": 13.764383561643836
+        },
+        {
+          "bond_id": "main-B592",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AAA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B190",
+          "valuation_date": "2023-03-27",
+          "credit_rating": "AA",
+          "liquidity_category": "high",
+          "market_regime": "normal",
+          "maturity": 11.857534246575343
+        },
+        {
+          "bond_id": "main-B506",
+          "valuation_date": "2023-03-13",
+          "credit_rating": "CCC",
+          "liquidity_category": "severe",
+          "market_regime": "normal",
+          "maturity": 2.8904109589041096
+        }
+      ],
+      "shocks": {
+        "rates": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 13,
+            "max_adverse": 0.44572945588137713,
+            "mean_change": -0.0399223998185196
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 6,
+            "max_adverse": 0.5910635771828794,
+            "mean_change": -0.45868841692430956
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 1,
+            "max_adverse": 1.0821827367134205,
+            "mean_change": -4.3790815675405135
+          }
+        },
+        "credit": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 3,
+            "max_adverse": 0.44572945588137713,
+            "mean_change": -0.04839799296072961
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 3,
+            "max_adverse": 0.4123080554085874,
+            "mean_change": -0.4962991965967054
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 1,
+            "max_adverse": 0.8842113927192798,
+            "mean_change": -4.5961646307592545
+          }
+        },
+        "liquidity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 8,
+            "max_adverse": 0.13391262542216964,
+            "mean_change": -0.011911309802217147
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 16,
+            "max_adverse": 0.6239063361458648,
+            "mean_change": -0.08558110124085068
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "fixed-cashflow direction",
+            "violations": 5,
+            "max_adverse": 1.9513885310324923,
+            "mean_change": -0.7510617618374656
+          }
+        },
+        "coupon": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 4,
+            "max_adverse": 0.18748963538078556,
+            "mean_change": 0.05292672261131969
+          },
+          "10": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 4,
+            "max_adverse": 0.33913711298630744,
+            "mean_change": 0.5018804525119784
+          },
+          "100": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "bp of independent input",
+            "interpretation": "conditional clean coupon diagnostic",
+            "violations": 0,
+            "max_adverse": 0.0,
+            "mean_change": 4.904354391085502
+          }
+        },
+        "maturity": {
+          "1": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -0.5169474350087918
+          },
+          "2": {
+            "count": 100,
+            "unsupported_count": 0,
+            "unit": "years",
+            "interpretation": "unsigned diagnostic",
+            "violations": null,
+            "max_adverse": null,
+            "mean_change": -0.9719413823249987
+          }
+        }
+      }
+    }
+  }
+}

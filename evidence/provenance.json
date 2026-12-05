@@ -1,0 +1,56 @@
+[
+  {
+    "source": "reports/phase3/comparison.json",
+    "source_sha256": "53a85fa010b4fcba776d0fa7deb8658ed2df573a09c021cc3a4074899d7ea15d",
+    "exported": "evidence/phase3/comparison.json",
+    "exported_sha256": "53a85fa010b4fcba776d0fa7deb8658ed2df573a09c021cc3a4074899d7ea15d"
+  },
+  {
+    "source": "reports/phase3/validation.png",
+    "source_sha256": "fe30a6e744ce73f5604ee742fd99cd64ddd0b0a361b2f1307af26433eb85f0e2",
+    "exported": "evidence/phase3/validation.png",
+    "exported_sha256": "fe30a6e744ce73f5604ee742fd99cd64ddd0b0a361b2f1307af26433eb85f0e2"
+  },
+  {
+    "source": "reports/phase3_1/eligibility.csv",
+    "source_sha256": "0ab336ad6a77ca915798c3c2f144247de2f4351bace2df18ab7581bdaaddf1c0",
+    "exported": "evidence/phase3_1/eligibility.csv",
+    "exported_sha256": "0ab336ad6a77ca915798c3c2f144247de2f4351bace2df18ab7581bdaaddf1c0"
+  },
+  {
+    "source": "reports/phase4/construction_diagnostics.json",
+    "source_sha256": "64ded8389516094f6e6fb6b013157d9eba5dc09927f0c5eb7ddd1e06f4a933aa",
+    "exported": "evidence/phase4/construction_diagnostics.json",
+    "exported_sha256": "64ded8389516094f6e6fb6b013157d9eba5dc09927f0c5eb7ddd1e06f4a933aa"
+  },
+  {
+    "source": "reports/phase4/calibration_diagnostics.png",
+    "source_sha256": "04a48af8675d27661a9a55189395a62b473a948ad863b2a01e373c9998426e16",
+    "exported": "evidence/phase4/calibration_diagnostics.png",
+    "exported_sha256": "04a48af8675d27661a9a55189395a62b473a948ad863b2a01e373c9998426e16"
+  },
+  {
+    "source": "reports/phase6/performance_benchmark.json",
+    "source_sha256": "86ba78e5e9bc9b20adaec9034dac6de045694a675032d9f640950882ea4c9c78",
+    "exported": "evidence/phase6/performance_benchmark.json",
+    "exported_sha256": "2321d72e58ebaf2114284c8dfe94062a535bbc3dc4b48732ba2f2936731d7530"
+  },
+  {
+    "source": "reports/phase6_holdout/final_evaluation.json",
+    "source_sha256": "ab78e75f870d1d344dfd145afdee9e3219d446bf239ffc4a9b5721be9e49e41e",
+    "exported": "evidence/phase6_holdout/final_evaluation.json",
+    "exported_sha256": "ab78e75f870d1d344dfd145afdee9e3219d446bf239ffc4a9b5721be9e49e41e"
+  },
+  {
+    "source": "reports/engineering_audit/stratified_sensitivity.json",
+    "source_sha256": "68e2db5219b3e2d47cebd8a690d8edd7c3168035b9a98a7b127998323e314824",
+    "exported": "evidence/engineering_audit/stratified_sensitivity.json",
+    "exported_sha256": "68e2db5219b3e2d47cebd8a690d8edd7c3168035b9a98a7b127998323e314824"
+  },
+  {
+    "source": "reports/engineering_audit/dependency_audit.json",
+    "source_sha256": "6aa4c3bb2b55dfeb8ed167241a0d0fbe81d8dfe0f9a0aeba416d775ae3308748",
+    "exported": "evidence/engineering_audit/dependency_audit.json",
+    "exported_sha256": "e6d5c66490d7a10c21c0028de6ce35c6d530f97bb673517ef80eba26d04339f0"
+  }
+]

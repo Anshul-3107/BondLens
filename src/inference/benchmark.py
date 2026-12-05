@@ -1,4 +1,5 @@
 """CPU performance benchmarking, sample gate checks, and authorized holdout evaluation."""
+
 import json
 import os
 from pathlib import Path
@@ -183,7 +184,7 @@ def _extract_interval_arrays(responses, coverage: float) -> tuple[np.ndarray, np
         else:
             lower.append(float(match.lower_100))
             upper.append(float(match.upper_100))
-        review.append(item.status == "review_required")
+        review.append(not item.actionable)
         ood.append(bool(item.ood))
     return (
         np.asarray(lower, dtype=float),
@@ -249,11 +250,7 @@ def evaluate_holdout(
     elif mode == "benchmark_test":
         manifest = inventory(input_path)
         test_bounds = manifest["test"]
-        all_rows = [
-            json.loads(line)
-            for line in input_path.read_text(encoding="utf-8").splitlines()
-            if line.strip()
-        ]
+        all_rows = [json.loads(line) for line in input_path.read_text(encoding="utf-8").splitlines() if line.strip()]
         test_rows = [row for row in all_rows if test_bounds["start"] <= row["valuation_date"] <= test_bounds["end"]]
         validate_panel(all_rows)
         truths = []

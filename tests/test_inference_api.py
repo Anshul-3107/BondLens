@@ -1,4 +1,5 @@
 """Non-training inference and FastAPI contract, validation, parity, and provenance tests."""
+
 from copy import deepcopy
 import json
 from pathlib import Path
@@ -142,7 +143,15 @@ def test_derived_fields_optional_and_consistency_checked():
     stripped = {
         k: v
         for k, v in row.items()
-        if k not in ("remaining_maturity_years", "bond_age_years", "risk_free_rate", "observed_transaction_price", "transaction_volume", "baseline_price")
+        if k
+        not in (
+            "remaining_maturity_years",
+            "bond_age_years",
+            "risk_free_rate",
+            "observed_transaction_price",
+            "transaction_volume",
+            "baseline_price",
+        )
     }
     bundle = _fixture_bundle()
     with _client_with_bundle(bundle) as client:
@@ -193,9 +202,22 @@ def test_unsupported_ood_unseen_and_nonpositive_reason_codes():
     callable_bond = {**base, "bond_id": "call-1", "instrument_type": "callable"}
     bad_rating = {**base, "bond_id": "rat-1", "credit_rating": "D"}
     bad_freq = {**base, "bond_id": "freq-1", "coupon_frequency": 12}
-    irregular_stub = {**base, "bond_id": "stub-1", "issue_date": "2020-01-15", "coupon_rate": 0.05, "remaining_maturity_years": None, "bond_age_years": None}
+    irregular_stub = {
+        **base,
+        "bond_id": "stub-1",
+        "issue_date": "2020-01-15",
+        "coupon_rate": 0.05,
+        "remaining_maturity_years": None,
+        "bond_age_years": None,
+    }
     no_curve = {**base, "bond_id": "noc-1", "curve_zero_rates": None, "risk_free_rate": None}
-    matured = {**base, "bond_id": "mat-1", "valuation_date": base["maturity_date"], "remaining_maturity_years": None, "bond_age_years": None}
+    matured = {
+        **base,
+        "bond_id": "mat-1",
+        "valuation_date": base["maturity_date"],
+        "remaining_maturity_years": None,
+        "bond_age_years": None,
+    }
     too_long = {**base, "bond_id": "long-1", "maturity_date": "2065-01-31", "remaining_maturity_years": None}
     unseen_sector = {**base, "bond_id": "sec-1", "sector": "Quantum Mining"}
     missing_sector = {**base, "bond_id": "msec-1", "sector": None}
@@ -213,7 +235,21 @@ def test_unsupported_ood_unseen_and_nonpositive_reason_codes():
         "benchmark_credit_spread_bps": 50000.0,
     }
 
-    items = [base, eur_bond, callable_bond, bad_rating, bad_freq, irregular_stub, no_curve, matured, too_long, unseen_sector, missing_sector, ood_high, nonpositive]
+    items = [
+        base,
+        eur_bond,
+        callable_bond,
+        bad_rating,
+        bad_freq,
+        irregular_stub,
+        no_curve,
+        matured,
+        too_long,
+        unseen_sector,
+        missing_sector,
+        ood_high,
+        nonpositive,
+    ]
     with _client_with_bundle(_fixture_bundle()) as client:
         resp = client.post("/v1/predict", json={"items": items})
         assert resp.status_code == 200
@@ -266,7 +302,10 @@ def test_unbounded_and_ood_disabled_modes():
         body = resp.json()
         assert body["status"] == "review_required"
         assert "UNBOUNDED_INTERVAL" in body["reason_codes"]
-        assert any(bound["status"] == "unbounded" and bound["lower"] is None and bound["upper"] is None for bound in body["intervals"])
+        assert any(
+            bound["status"] == "unbounded" and bound["lower"] is None and bound["upper"] is None
+            for bound in body["intervals"]
+        )
 
 
 def test_startup_rejects_untrusted_or_missing_artifacts(tmp_path):

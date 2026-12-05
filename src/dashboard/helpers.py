@@ -1,6 +1,8 @@
 """Pure dashboard helpers for presets, API/bundle invocation, and report summaries."""
+
 from datetime import date
 import json
+import logging
 from pathlib import Path
 from typing import Any
 from urllib import error as urlerror
@@ -126,8 +128,12 @@ def build_valuation_request_dict(
         "benchmark_credit_spread_bps": float(benchmark_credit_spread_bps),
         "historical_trading_volume": float(historical_trading_volume),
         "historical_trade_frequency": float(historical_trade_frequency),
-        "days_since_last_trade": int(days_since_last_trade) if has_prior_trade and days_since_last_trade is not None else None,
-        "last_observed_price": float(last_observed_price) if has_prior_trade and last_observed_price is not None else None,
+        "days_since_last_trade": int(days_since_last_trade)
+        if has_prior_trade and days_since_last_trade is not None
+        else None,
+        "last_observed_price": float(last_observed_price)
+        if has_prior_trade and last_observed_price is not None
+        else None,
         "bid_ask_spread_proxy_bps": float(bid_ask_spread_proxy_bps),
         "market_volatility": float(market_volatility),
         "market_regime": market_regime,
@@ -159,6 +165,8 @@ def predict_items(
     """Run batch inference through either an in-process ValuationBundle or FastAPI HTTP."""
     if not items:
         raise ValueError("Provide at least one observation to score")
+    if len(items) > 1000:
+        raise ValueError("Batch limit is 1000 observations")
     validated = [BondValuationRequest.model_validate(strip_label_fields(item)) for item in items]
     if api_url:
         base = api_url.rstrip("/")
@@ -215,11 +223,37 @@ def summarize_batch(results: list[dict[str, Any]]) -> tuple[dict[str, Any], pd.D
     return summary, frame
 
 
+def subgroup_coverage_table(report: dict) -> pd.DataFrame:
+    """Expose measured subgroup gaps and counts without rerunning the holdout."""
+    rows = []
+    for level, details in report.get("interval_metrics", {}).items():
+        for field in ("credit_rating", "market_regime", "liquidity_category"):
+            for group, values in details.get("groups", {}).get(field, {}).items():
+                rows.append(
+                    dict(
+                        coverage=float(level),
+                        group_type=field,
+                        group=group,
+                        count=values["count"],
+                        empirical_coverage=values["empirical_coverage"],
+                        coverage_gap=values["coverage_gap"],
+                        sufficient_support=values.get("minimum_subgroup_support_met", False),
+                    )
+                )
+    return pd.DataFrame(rows)
+
+
 def load_report_artifacts(reports_root: Path = Path("reports")) -> dict[str, Any]:
     """Read optional measured diagnostic files for offline inspection."""
     artifacts: dict[str, Any] = {}
     eligibility_path = reports_root / "phase3_1" / "eligibility.csv"
-    artifacts["eligibility"] = pd.read_csv(eligibility_path) if eligibility_path.exists() else None
+    if not eligibility_path.exists() and reports_root == Path("reports"):
+        eligibility_path = Path("evidence/phase3_1/eligibility.csv")
+    try:
+        artifacts["eligibility"] = pd.read_csv(eligibility_path) if eligibility_path.exists() else None
+    except (OSError, ValueError, pd.errors.ParserError):
+        logging.getLogger(__name__).warning("Eligibility report unavailable")
+        artifacts["eligibility"] = None
     for key, rel in (
         ("comparison", "phase3/comparison.json"),
         ("phase4_diagnostics", "phase4/construction_diagnostics.json"),
@@ -227,5 +261,13 @@ def load_report_artifacts(reports_root: Path = Path("reports")) -> dict[str, Any
         ("phase6_holdout", "phase6_holdout/final_evaluation.json"),
     ):
         path = reports_root / rel
-        artifacts[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+        if not path.exists() and reports_root == Path("reports"):
+            path = Path("evidence") / rel
+        try:
+            artifacts[key] = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+            if artifacts[key] is not None and not isinstance(artifacts[key], dict):
+                artifacts[key] = None
+        except (OSError, ValueError):
+            logging.getLogger(__name__).warning("Diagnostic report unavailable: %s", rel)
+            artifacts[key] = None
     return artifacts

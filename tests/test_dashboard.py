@@ -1,4 +1,5 @@
 """Non-training tests for BondLens Streamlit dashboard helpers and UI rendering."""
+
 from datetime import date
 import json
 from pathlib import Path
@@ -106,7 +107,9 @@ def test_load_report_artifacts_handles_missing_and_present(tmp_path):
     (tmp_path / "phase3_1").mkdir()
     (tmp_path / "phase3_1" / "eligibility.csv").write_text("model,eligible\ndcf,True\n", encoding="utf-8")
     (tmp_path / "phase6").mkdir()
-    (tmp_path / "phase6" / "performance_benchmark.json").write_text(json.dumps({"under_180s_gate": True}), encoding="utf-8")
+    (tmp_path / "phase6" / "performance_benchmark.json").write_text(
+        json.dumps({"under_180s_gate": True}), encoding="utf-8"
+    )
     loaded = load_report_artifacts(tmp_path)
     assert loaded["eligibility"].iloc[0]["model"] == "dcf"
     assert loaded["phase6_benchmark"]["under_180s_gate"] is True

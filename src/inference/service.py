@@ -1,5 +1,7 @@
 """Trusted bundle loading and unified single/batch inference engine."""
+
 from pathlib import Path
+from math import isfinite
 from src.data.features import feature_frame
 from src.data.simulation import RATINGS
 from src.inference.schemas import (
@@ -31,7 +33,10 @@ def _unsupported_reasons(request: BondValuationRequest) -> list[str]:
             + request.maturity_date.month
             - request.issue_date.month
         )
-        if months % (12 // request.coupon_frequency) or shift_months(request.maturity_date, -months) != request.issue_date:
+        if (
+            months % (12 // request.coupon_frequency)
+            or shift_months(request.maturity_date, -months) != request.issue_date
+        ):
             reasons.append("IRREGULAR_COUPON_SCHEDULE")
     if request.valuation_date >= request.maturity_date:
         reasons.append("MATURED_INSTRUMENT")
@@ -123,7 +128,16 @@ class ValuationBundle:
             return [item for item in outputs if item is not None]
 
         feature_rows = [item[2] for item in supported]
-        engine_results = self.engine.predict(feature_rows)
+        try:
+            engine_results = self.engine.predict(feature_rows)
+        except (ValueError, OverflowError, FloatingPointError):
+            # Isolate a numeric failure so other valid rows remain serviceable.
+            engine_results = []
+            for row in feature_rows:
+                try:
+                    engine_results.extend(self.engine.predict([row]))
+                except (ValueError, OverflowError, FloatingPointError) as error:
+                    engine_results.append(dict(status="invalid_input", error=str(error)))
         ok_positions = [pos for pos, res in enumerate(engine_results) if res["status"] != "invalid_input"]
         baseline_map: dict[int, float] = {}
         if ok_positions:
@@ -139,6 +153,17 @@ class ValuationBundle:
                     [_map_engine_error(res.get("error"))],
                     error=res.get("error"),
                 )
+                continue
+
+            numeric = [res["price"], res["normalized_price"]]
+            numeric.extend(
+                value
+                for bound in res["intervals"]
+                for key, value in bound.items()
+                if key in ("lower", "upper", "lower_100", "upper_100") and value is not None
+            )
+            if not all(isfinite(value) for value in numeric):
+                outputs[orig_index] = self._suppressed_response(req, ["INVALID_NUMERIC_OUTPUT"])
                 continue
 
             reasons: list[str] = []
@@ -163,7 +188,15 @@ class ValuationBundle:
             factor = req.face_value / 100
             baseline_price = float(baseline_map[pos] * factor)
             ml_adjustment = float(res["price"] - baseline_price)
-            actionable = res["status"] in ("within_reference", "valid_unchecked") and res["normalized_price"] > 0
+            actionable = (
+                res["status"] == "within_reference"
+                and self.metadata.get("ood_enabled") is True
+                and res.get("ood") is False
+                and res["normalized_price"] > 0
+                and bool(res["intervals"])
+                and all(bound["status"] == "finite" for bound in res["intervals"])
+                and not res.get("data_quality_warnings")
+            )
 
             outputs[orig_index] = ValuationResponse(
                 bond_id=req.bond_id,
