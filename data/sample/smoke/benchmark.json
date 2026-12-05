@@ -1,0 +1,131 @@
+{
+  "data_source": "synthetic",
+  "config": {
+    "seed": 42,
+    "bonds": 24,
+    "issuers": 8,
+    "weeks": 20,
+    "start": "2022-01-03",
+    "stress_start": 12,
+    "stress_end": 17,
+    "namespace": "main"
+  },
+  "rows": 480,
+  "trades": 165,
+  "bonds": 24,
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpus": 16
+  },
+  "metrics": {
+    "count": 165,
+    "mae": 75.78337383840389,
+    "rmse": 146.1114791572245,
+    "median_absolute_error": 30.596047387710314,
+    "mean_signed_error": -61.62711350999081
+  },
+  "batch_seconds": 0.03003679999983433,
+  "rows_per_second": 15980.39737930297,
+  "single_median_seconds": 3.025000000889122e-05,
+  "single_p95_seconds": 3.329999981360743e-05,
+  "splits": {
+    "train": {
+      "rows": 288,
+      "trades": 115,
+      "start": "2022-01-03",
+      "end": "2022-03-21"
+    },
+    "validation": {
+      "rows": 48,
+      "trades": 15,
+      "start": "2022-03-28",
+      "end": "2022-04-04"
+    },
+    "calibration": {
+      "rows": 72,
+      "trades": 11,
+      "start": "2022-04-11",
+      "end": "2022-04-25"
+    },
+    "test": {
+      "rows": 72,
+      "trades": 24,
+      "start": "2022-05-02",
+      "end": "2022-05-16"
+    }
+  },
+  "groups": {
+    "credit_rating": {
+      "AA": {
+        "count": 54,
+        "mae": 72.79425962914962,
+        "rmse": 137.87246817723363,
+        "median_absolute_error": 27.118420427577348,
+        "mean_signed_error": -72.29802041824868
+      },
+      "AAA": {
+        "count": 67,
+        "mae": 103.65222864857462,
+        "rmse": 187.82469984344507,
+        "median_absolute_error": 56.80030568802795,
+        "mean_signed_error": -100.02876917098027
+      },
+      "BB": {
+        "count": 35,
+        "mae": 42.530363781431255,
+        "rmse": 60.28665271115935,
+        "median_absolute_error": 27.432012223237507,
+        "mean_signed_error": 15.248350077163192
+      },
+      "BBB": {
+        "count": 9,
+        "mae": 15.567179061996448,
+        "rmse": 24.028357449319813,
+        "median_absolute_error": 11.413200766113277,
+        "mean_signed_error": -10.682816089787556
+      }
+    },
+    "liquidity_category": {
+      "high": {
+        "count": 112,
+        "mae": 57.67558604369994,
+        "rmse": 93.17772101195483,
+        "median_absolute_error": 31.23113497026452,
+        "mean_signed_error": -37.54333466627276
+      },
+      "moderate": {
+        "count": 42,
+        "mae": 96.76593383355413,
+        "rmse": 163.8843418742911,
+        "median_absolute_error": 19.100762876430394,
+        "mean_signed_error": -95.38154339583775
+      },
+      "severe": {
+        "count": 11,
+        "mae": 180.0383477666341,
+        "rmse": 359.5552858297973,
+        "median_absolute_error": 36.119397163162944,
+        "mean_signed_error": -177.9632203546135
+      }
+    },
+    "market_regime": {
+      "normal": {
+        "count": 139,
+        "mae": 53.4958070901845,
+        "rmse": 90.17437537668849,
+        "median_absolute_error": 25.370253636703637,
+        "mean_signed_error": -44.11556845490072
+      },
+      "stress": {
+        "count": 26,
+        "mae": 194.93613453080752,
+        "rmse": 303.33061537913704,
+        "median_absolute_error": 135.68906184109574,
+        "mean_signed_error": -155.24652745835704
+      }
+    }
+  },
+  "elapsed_seconds": 0.15983669999968697
+}
