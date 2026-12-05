@@ -124,6 +124,51 @@ def test_metadata_mismatch_without_artifact_generation():
             validate_metadata(bad,point)
 
 
+def test_report_plots_degenerate_histograms(tmp_path):
+    from src.uncertainty.workflow import report_plots
+    rows = [
+        "method,coverage,bond_id,valuation_date,actual,predicted,lower,upper,width,score,covered,ood,anomaly_score,liquidity_category,market_regime",
+        "standard,0.8,b1,2023-05-22,95.0,90.0,74.90095884034653,105.09904115965346,30.198082319306927,5.0,True,False,0.5,high,normal",
+        "standard,0.8,b2,2023-05-22,96.0,91.0,75.90095884034654,106.09904115965347,30.19808231930693,5.0,True,False,0.5,moderate,stress",
+        "standard,0.9,b1,2023-05-22,95.0,90.0,-inf,inf,inf,5.0,True,False,0.5,high,normal",
+        "standard,0.9,b2,2023-05-22,96.0,91.0,-inf,inf,inf,5.0,True,False,0.5,moderate,stress",
+    ]
+    (tmp_path / "calibration_diagnostics.csv").write_text("\n".join(rows), encoding="utf-8")
+    report_plots(tmp_path)
+    assert (tmp_path / "calibration_diagnostics.png").exists()
+    (tmp_path / "calibration_diagnostics.csv").write_text("\n".join([rows[0], rows[3], rows[4]]), encoding="utf-8")
+    report_plots(tmp_path)
+    assert (tmp_path / "calibration_diagnostics.png").exists()
+
+
+def test_ood_score_with_missing_history_without_fit():
+    from src.data.features import NUMERIC, CATEGORICAL
+    from src.uncertainty.ood import OODDetector
+    class Identity:
+        def transform(self, frame):
+            return frame
+    class DummyForest:
+        def score_samples(self, x):
+            return np.full(len(x), -0.4)
+    rows, _ = simulate(SimulationConfig(bonds=4, issuers=2, weeks=10))
+    frame = feature_frame(rows[:2])
+    assert all(frame[col].dtype.kind == "f" for col in NUMERIC)
+    detector = OODDetector(
+        Identity(),
+        DummyForest(),
+        0.5,
+        {col: -1e6 for col in NUMERIC},
+        {col: 1e6 for col in NUMERIC},
+        {col: set(frame[col].dropna()) for col in CATEGORICAL},
+    )
+    scored = detector.score(frame)
+    assert len(scored) == 2 and not any(item["ood"] for item in scored)
+    assert all("missing:days_since_last_trade" in item["data_quality_warnings"] for item in scored)
+    object_frame = frame.copy()
+    object_frame["days_since_last_trade"] = np.array([None, None], dtype=object)
+    assert detector.score(object_frame) == scored
+
+
 @pytest.mark.training
 def test_manual_workflow_and_reload(tmp_path):
     from src.ml.models import save_model

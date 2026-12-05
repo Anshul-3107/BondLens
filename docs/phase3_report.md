@@ -1,6 +1,6 @@
 # Phase 3 implementation report
 
-IMPLEMENTATION COMPLETE ? AWAITING MANUAL MODEL TRAINING
+Status: HISTORICAL PRE-EXECUTION IMPLEMENTATION SNAPSHOT (superseded by owner training run and [docs/phase3_1_audit.md](phase3_1_audit.md)). Final training comparison (`reports/phase3/comparison.json`, `models/phase3/selected.json`) selected `dcf` as the sole eligible model after all four learned challengers failed directional counterfactual diagnostics.
 
 Existing implementation audit passed 22 tests before modification. Final non-training suite passed 29 tests with 4 training-dependent tests skipped in 1.92 seconds. Syntax compilation, import checks, CLI help, GPU discovery and dependency compatibility passed. The existing dataset audit and DCF validation command completed successfully. No learned preprocessing or estimator fitting was executed.
 

@@ -1,6 +1,6 @@
 # Phase 3 manual training guide
 
-Status is IMPLEMENTATION COMPLETE — AWAITING MANUAL MODEL TRAINING. All model scores, fitting durations, winning candidate, saved trained artifacts, model inference benchmarks and training-dependent tests are PENDING MANUAL EXECUTION.
+Status: EXECUTED BY OWNER AND AUDITED IN PHASE 3.1. `dcf` is the frozen selected model (`models/phase3/selected.json`, `50.24s` end-to-end). See [docs/phase3_1_audit.md](phase3_1_audit.md) for measured comparison tables and counterfactual diagnostics. Default pytest continues to skip `@pytest.mark.training` unless `--run-training` is passed by the owner.
 
 ## PowerShell commands
 

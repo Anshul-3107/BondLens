@@ -1,45 +1,64 @@
 # BondLens
 
-Phase 1 foundation for VIT × Yubi Problem 2. The proposed CPU engine estimates a clean price per 100 face and reports 90% and 95% prediction intervals for illiquid corporate bonds. The current executable checks cover repository contracts only.
+CPU valuation, uncertainty quantification, API, and dashboard system for VIT × Yubi Problem 2. BondLens estimates clean prices and calibrated 80%, 90%, 95%, and 99% prediction intervals with Isolation Forest out-of-distribution (OOD) review gating for illiquid fixed-rate bullet USD corporate bonds.
 
-## Run foundation checks
+See [architecture](docs/architecture.md), [financial conventions](docs/financial_assumptions.md), [data strategy](docs/data_strategy.md), [dataset schema](docs/dataset_schema.md), [delivery plan](docs/development_plan.md), [Phase 3.1 audit](docs/phase3_1_audit.md), [uncertainty methodology](docs/uncertainty_methodology.md), [AI audit log](docs/ai_audit_log.md), and [submission summary](SUBMISSION.md).
+
+## Environment setup
 
 From the repository root on Windows with CPython 3.11.9:
 
 ```powershell
 py -3.11 -m venv .venv
-.\.venv\Scripts\python -m pip install --require-hashes -r requirements-dev.txt
-.\.venv\Scripts\python -m pytest
+.\.venv\Scripts\python.exe -m pip install --require-hashes -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pytest
 ```
 
-On Linux use `python3.11 -m venv .venv` and substitute `.venv/bin/python`. With Docker installed run `docker build -t bondlens-foundation .` then `docker run --rm bondlens-foundation`. Docker verification is pending. The final one-command valuation sample and three-minute timing gate are scheduled for integration.
+On Linux use `python3.11 -m venv .venv` and `.venv/bin/python`. Default `pytest` runs all non-training tests (`90` tests) and skips `@pytest.mark.training` (`5` tests) per [AGENTS.md](AGENTS.md). Owner-authorized fitting tests run with `--run-training`.
 
-The planned flow runs point-in-time inputs through a financial baseline and a validation-selected estimator, then attaches calibration bounds and OOD diagnostics. See [architecture](docs/architecture.md), [conventions](docs/financial_assumptions.md), [data strategy](docs/data_strategy.md), [delivery and tests](docs/development_plan.md) and [AI audit](docs/ai_audit_log.md).
+## Pipeline execution (Phases 2–7)
 
-The original assignment PDF was absent at initialization. Requirements and scoring currently follow the supplied brief. Verify the official template and deadline before freeze.
-
-## Phase 2 execution
-
-The implemented runtime uses Python standard-library double-precision arithmetic and seeded simulation. Development dependencies retain the verified hash lock. Use the following commands from the repository root on Windows.
-
+### Phase 2 — Pricing & synthetic market panel
 ```powershell
-.\.venv\Scripts\python -m scripts.phase2 --size smoke --output data/sample/smoke
-.\.venv\Scripts\python -m scripts.phase2 --size benchmark --output reports/benchmark
-.\.venv\Scripts\python -m scripts.phase2 --size stress --seed 91 --output reports/stress
-.\.venv\Scripts\python -m scripts.phase2 --input data/sample/smoke/observations.jsonl --output reports/repriced
-.\.venv\Scripts\python -m pytest
+.\.venv\Scripts\python.exe -m scripts.phase2 --size smoke --output data/sample/smoke
+.\.venv\Scripts\python.exe -m scripts.phase2 --size benchmark --output reports/benchmark
+.\.venv\Scripts\python.exe -m scripts.phase2 --size stress --seed 91 --output reports/stress
 ```
 
-Each phase2 command generates or loads a panel, validates it, prices it, measures baseline errors and saves JSONL plus benchmark.json. SimulationConfig additionally exposes issuer count, bond count, horizon, start date, stress interval and namespace through Python. The benchmark preset is 1,000 bonds and 104 weeks.
+### Phase 3 & 3.1 — Feature audit, candidate training & consistency audit
+Executed manually by the owner on `reports/benchmark/observations.jsonl` (`--device cpu --variants 2 --seed 42`). All four learned challengers failed sampled directional counterfactual checks, so `dcf` was verified and selected in `models/phase3/selected.json` (see [docs/phase3_1_audit.md](docs/phase3_1_audit.md)).
+```powershell
+.\.venv\Scripts\python.exe -m scripts.phase3 audit --input reports/benchmark/observations.jsonl --output reports/phase3
+.\.venv\Scripts\python.exe -m scripts.phase3 train --input reports/benchmark/observations.jsonl --output reports/phase3 --models models/phase3 --device cpu --variants 2
+.\.venv\Scripts\python.exe -m scripts.audit_selection
+```
 
-Docker retains the test default. After building, run `docker run --rm bondlens-foundation python -m scripts.phase2 --size smoke` for the sample. Bind-mount /bondlens/reports to retain container reports. Docker verification remains pending.
+### Phase 4 — Split conformal calibration & OOD diagnostics
+Executed manually by the owner (`models/phase4/`, `reports/phase4/`), verified compatible with `models/phase3/dcf`:
+```powershell
+.\.venv\Scripts\python.exe -m scripts.phase4 inventory
+.\.venv\Scripts\python.exe -m scripts.phase4 build --method standard --coverage 0.8 0.9 0.95 0.99 --ood-acceptance 0.95 --seed 42 --trust-local-artifacts
+.\.venv\Scripts\python.exe -m scripts.phase4 verify --trust-local-artifacts
+```
 
-See [implemented conventions](docs/financial_assumptions.md) and [dataset schema](docs/dataset_schema.md). The actual implementation reports clean currency amounts for supplied face value. Phase 1 per-100 and 30/360 proposals are superseded. Prediction intervals and model training remain later phases.
+### Phase 5 — FastAPI valuation service (`src/api/` + `src/inference/`)
+```powershell
+$env:BONDLENS_TRUST_LOCAL_ARTIFACTS = "1"
+.\.venv\Scripts\python.exe -m uvicorn src.api.app:app --host 127.0.0.1 --port 8000
+```
+Routes: `GET /health`, `POST /v1/predict` (ordered batch, including 1-item lists), and `POST /v1/predict/single`.
 
-## Phase 3 manual execution
+### Phase 6 — Serving benchmark & authorized fresh holdout evaluation
+```powershell
+.\.venv\Scripts\python.exe -m scripts.phase6 benchmark --trust-local-artifacts --output reports/phase6
+.\.venv\Scripts\python.exe -m scripts.phase6 evaluate-holdout --mode fresh_holdout --output reports/phase6_holdout --seed 2026 --trust-local-artifacts --authorize-final-evaluation
+```
 
-The feature, preprocessing, candidate training, validation selection, persistence and point-prediction implementation is available. Follow docs/phase3_manual.md for exact PowerShell commands, arguments and outputs. Training results are PENDING MANUAL EXECUTION. Default pytest skips all fitting tests. The owner enables them with --run-training.
+### Phase 7 — Streamlit dashboard (`src/dashboard/`)
+```powershell
+$env:BONDLENS_TRUST_LOCAL_ARTIFACTS = "1"
+.\.venv\Scripts\python.exe -m streamlit run src/dashboard/app.py
+```
 
-## Phase 4 uncertainty implementation
-
-Standard split conformal, optional fixed adaptive scaling, Isolation Forest diagnostics and combined DCF interval inference are implemented. Manual execution commands and statistical limitations are in docs/uncertainty_methodology.md. Phase 4 artifact generation and OOD fitting must be executed by the owner. Test results from Phase 2 already exposed the eventual test period through all-panel baseline diagnostics, so final independent evaluation requires a fresh locked holdout.
+### Docker note
+[Dockerfile](Dockerfile) pins `python:3.11.9-slim` by SHA-256 digest and installs hash-locked `requirements-dev.txt`. Docker CLI is not installed on this Windows host, so container build and in-container runtime remain unverified locally.

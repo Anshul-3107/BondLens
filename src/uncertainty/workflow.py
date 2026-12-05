@@ -137,6 +137,18 @@ def build(dataset: Path, point_directory: Path, output: Path, reports: Path, *, 
     LOG.info("Artifacts=%s reports=%s; elapsed=%.3fs",output,reports,timings["total_build_seconds"])
 
 
+def _plot_hist(ax, values, **kwargs) -> None:
+    """Plot histogram safely when finite values are empty or constant within roundoff."""
+    arr = np.asarray(values, dtype=float)
+    arr = arr[np.isfinite(arr)]
+    if not len(arr):
+        return
+    span = float(arr.max() - arr.min())
+    scale = max(1.0, float(np.max(np.abs(arr))))
+    bins = 1 if span <= 1e-11 * scale else min(40, max(1, len(arr)))
+    ax.hist(arr, bins=bins, **kwargs)
+
+
 def report_plots(directory: Path):
     """Render only saved measured calibration construction diagnostics."""
     import matplotlib
@@ -146,11 +158,10 @@ def report_plots(directory: Path):
     fig,axes=plt.subplots(2,3,figsize=(15,8))
     for method,rows in data.groupby("method"):
         first=rows[rows.coverage==rows.coverage.min()]
-        axes[0,0].hist(first.score,bins=40,alpha=0.5,label=method)
+        _plot_hist(axes[0,0],first.score,alpha=0.5,label=method)
         coverage=rows.groupby("coverage").covered.mean()
         axes[0,1].plot(coverage.index,coverage.values,marker="o",label=method)
-        widths=rows.width[np.isfinite(rows.width)]
-        axes[0,2].hist(widths,bins=40,alpha=0.5,label=method)
+        _plot_hist(axes[0,2],rows.width,alpha=0.5,label=method)
     axes[0,0].set_title("Calibration nonconformity scores")
     axes[0,1].plot([0,1],[0,1],linestyle="--",color="black")
     axes[0,1].set(xlabel="Nominal coverage",ylabel="Calibration coverage")
@@ -161,7 +172,7 @@ def report_plots(directory: Path):
     unique=data.drop_duplicates(["bond_id","valuation_date"])
     anomaly=unique.anomaly_score.dropna()
     if len(anomaly):
-        axes[1,2].hist(anomaly,bins=40)
+        _plot_hist(axes[1,2],anomaly)
     axes[1,2].set_title("OOD anomaly scores (uncalibrated)")
     axes[0,0].legend()
     axes[0,1].legend()

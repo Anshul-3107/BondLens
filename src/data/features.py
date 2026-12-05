@@ -34,7 +34,9 @@ def feature_frame(rows: list[dict]) -> pd.DataFrame:
                       baseline_100=value.clean*scale, accrued_100=value.accrued*scale)
         record.update({name: row.get(name) if row.get(name) is not None else np.nan for name in CATEGORICAL})
         output.append(record)
-    return pd.DataFrame(output, columns=FEATURES)
+    frame = pd.DataFrame(output, columns=FEATURES)
+    frame[NUMERIC] = frame[NUMERIC].astype(float)
+    return frame
 
 
 def targets(rows: list[dict]) -> np.ndarray:

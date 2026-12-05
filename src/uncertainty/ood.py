@@ -1,6 +1,7 @@
 """Training-only Isolation Forest and deterministic reference support checks."""
 from dataclasses import dataclass
 import numpy as np
+import pandas as pd
 from sklearn.ensemble import IsolationForest
 from src.data.features import FEATURES, NUMERIC, CATEGORICAL
 from src.ml.models import preprocessor
@@ -37,7 +38,7 @@ class OODDetector:
             raise ValueError("Nonfinite anomaly score")
         result = []
         for (_, row), value in zip(ordered.iterrows(), values):
-            outside = [name for name in NUMERIC if not np.isnan(row[name]) and
+            outside = [name for name in NUMERIC if not pd.isna(row[name]) and
                        (not np.isfinite(self.minimum[name]) or row[name] < self.minimum[name] or row[name] > self.maximum[name])]
             unknown = [name for name in CATEGORICAL if row[name] not in self.categories[name]]
             missing = [name for name in FEATURES if row.isna()[name]]

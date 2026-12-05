@@ -1,8 +1,6 @@
 # Phase 4 uncertainty methodology and manual execution
 
-PHASE 4 IMPLEMENTATION COMPLETE — AWAITING MANUAL CALIBRATION AND OOD TRAINING.
-
-DCF remains the approved point predictor. No calibration artifact, auxiliary fit, Isolation Forest fit or final-test evaluation was executed during implementation. Learned challengers remain preserved.
+STATUS: IMPLEMENTED, OWNER-EXECUTED, AND VERIFIED (`models/phase4/`, `reports/phase4/`, `26.41s` build, `verify` passed). `dcf` remains the approved point predictor and learned challengers remain preserved.
 
 ## Statistical contract
 
@@ -77,9 +75,7 @@ Expected artifacts are models/phase4/metadata.json and models/phase4/ood.joblib.
 
 ## Repository and completion state
 
-The assignment PDF is still absent. Docker verification is pending. Git has no tracked baseline; recommend an owner-reviewed commit checkpoint covering source, lockfiles and documentation, plus an artifact hash manifest and reproducible generation commands. No automatic commit or push is performed.
+The assignment PDF is still absent. Docker verification remains pending on this host (`docker` CLI unavailable). Baseline commit `7831510` was pushed to `origin/master` prior to Phase 5–8 delivery.
 
-The Phase 3.1 selector defect concerned missing diagnostic counts and nonfinite report scores, which now fail fast. It did not cause DCF selection. All learned candidates had reproduced directional violations. The prior incorrect normal-only validation description was corrected to 3,298 normal and 458 stressed trades.
-
-All calibration generation and OOD fitting remains pending manual execution, including the marked integration test. After reviewing manual diagnostics and artifact verification, freeze the complete inference configuration, then agree on a fresh final holdout and its one-time evaluation. Calibration coverage alone is insufficient to approve production uncertainty.
+Phase 4 artifacts were built and verified (`n=3,577` stress calibration trades, `ood_threshold=0.522456`, standard radii `5.8101`/`7.8119`/`9.7132`/`18.0591`). Subsequent Phase 5 inference/API, Phase 6 CPU benchmarks plus owner-authorized fresh holdout evaluation (`reports/phase6_holdout/final_evaluation.json`), and Phase 7 Streamlit dashboard have been implemented and verified.
 
